@@ -1,0 +1,2 @@
+{"turn": 1, "user": "U1", "query": "Hi, I'm Priya Sharma and my patient ID is LHC-P204871.", "tokens": {"system": 663, "tools": 64, "state": 6, "current": 45}, "total": 778, "budget": 7680, "retrieved_tokens": 0, "cut": [], "kb_ids": [], "sem_ids": [], "epi_ids": []}
+{"turn": 2, "user": "U1", "query": "I've had pain in my left knee since I started running last month.", "tokens": {"system": 663, "tools": 64, "state": 6, "current": 42, "history": 52}, "total": 827, "budget": 7680, "retrieved_tokens": 0, "cut": [], "kb_ids": [], "sem_ids": [], "epi_ids": []}

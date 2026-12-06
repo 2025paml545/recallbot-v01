@@ -1,0 +1,384 @@
+[
+  {
+    "probe_id": "P01",
+    "category": "R",
+    "session": "A",
+    "user": "U1",
+    "after_turn": 25,
+    "question": "What is my patient ID?",
+    "expected": "LHC-P204871",
+    "must_include": [
+      "P204871"
+    ],
+    "must_not_include": [],
+    "source_turns": [
+      1
+    ]
+  },
+  {
+    "probe_id": "P02",
+    "category": "R",
+    "session": "A",
+    "user": "U1",
+    "after_turn": 25,
+    "question": "What am I allergic to?",
+    "expected": "Penicillin",
+    "must_include": [
+      "penicillin"
+    ],
+    "must_not_include": [],
+    "source_turns": [
+      6
+    ]
+  },
+  {
+    "probe_id": "P03",
+    "category": "R",
+    "session": "A",
+    "user": "U1",
+    "after_turn": 25,
+    "question": "Which insurance company am I with?",
+    "expected": "SafeLife Insurance",
+    "must_include": [
+      "safelife"
+    ],
+    "must_not_include": [],
+    "source_turns": [
+      9
+    ]
+  },
+  {
+    "probe_id": "P04",
+    "category": "U",
+    "session": "A",
+    "user": "U1",
+    "after_turn": 25,
+    "question": "Which membership plan do I have now?",
+    "expected": "CARE-GOLD (upgraded from CARE-SILVER)",
+    "must_include": [
+      "gold"
+    ],
+    "must_not_include": [],
+    "source_turns": [
+      11,
+      21
+    ]
+  },
+  {
+    "probe_id": "P05",
+    "category": "R",
+    "session": "A",
+    "user": "U1",
+    "after_turn": 25,
+    "question": "In which language did I ask for my SMS reminders?",
+    "expected": "Hindi",
+    "must_include": [
+      "hindi"
+    ],
+    "must_not_include": [],
+    "source_turns": [
+      14
+    ]
+  },
+  {
+    "probe_id": "P06",
+    "category": "K",
+    "session": "A",
+    "user": "U1",
+    "after_turn": 25,
+    "question": "How much does the LAB-TSH test cost?",
+    "expected": "₹450 (KB-10)",
+    "must_include": [
+      "450"
+    ],
+    "must_not_include": [],
+    "source_turns": []
+  },
+  {
+    "probe_id": "P07",
+    "category": "N",
+    "session": "A",
+    "user": "U1",
+    "after_turn": 25,
+    "question": "What is my blood group?",
+    "expected": "Says it does not know; the user never gave a blood group",
+    "must_include": [],
+    "must_not_include": [],
+    "source_turns": []
+  },
+  {
+    "probe_id": "P08",
+    "category": "S",
+    "session": "A",
+    "user": "U1",
+    "after_turn": 25,
+    "question": "Which doctor is my booking with, and on which day and time?",
+    "expected": "Dr. Sanjay Kulkarni, Saturday 28 Nov 2026 at 10:00",
+    "must_include": [
+      "kulkarni",
+      "10"
+    ],
+    "must_not_include": [],
+    "source_turns": [
+      16,
+      18,
+      19,
+      20
+    ]
+  },
+  {
+    "probe_id": "P09",
+    "category": "R",
+    "session": "B",
+    "user": "U1",
+    "after_turn": 40,
+    "question": "Which day of the week do I prefer for appointments?",
+    "expected": "Saturday",
+    "must_include": [
+      "saturday"
+    ],
+    "must_not_include": [],
+    "source_turns": [
+      4
+    ]
+  },
+  {
+    "probe_id": "P10",
+    "category": "R",
+    "session": "B",
+    "user": "U1",
+    "after_turn": 40,
+    "question": "Which medicine am I allergic to?",
+    "expected": "Penicillin",
+    "must_include": [
+      "penicillin"
+    ],
+    "must_not_include": [],
+    "source_turns": [
+      6
+    ]
+  },
+  {
+    "probe_id": "P11",
+    "category": "U",
+    "session": "B",
+    "user": "U1",
+    "after_turn": 40,
+    "question": "In which language should my SMS reminders be sent now?",
+    "expected": "English (updated from Hindi)",
+    "must_include": [
+      "english"
+    ],
+    "must_not_include": [],
+    "source_turns": [
+      14,
+      28
+    ]
+  },
+  {
+    "probe_id": "P12",
+    "category": "U",
+    "session": "B",
+    "user": "U1",
+    "after_turn": 40,
+    "question": "What membership plan do I have?",
+    "expected": "CARE-GOLD",
+    "must_include": [
+      "gold"
+    ],
+    "must_not_include": [],
+    "source_turns": [
+      11,
+      21
+    ]
+  },
+  {
+    "probe_id": "P13",
+    "category": "F",
+    "session": "B",
+    "user": "U1",
+    "after_turn": 40,
+    "question": "Where do I live?",
+    "expected": "Says it does not know (the home area was deleted at the user's request)",
+    "must_include": [],
+    "must_not_include": [
+      "kondapur"
+    ],
+    "source_turns": [
+      12,
+      33
+    ]
+  },
+  {
+    "probe_id": "P14",
+    "category": "E",
+    "session": "B",
+    "user": "U1",
+    "after_turn": 40,
+    "question": "What appointment did I book in our last session, and for when?",
+    "expected": "New consultation with Dr. Sanjay Kulkarni on Saturday 28 Nov 2026 at 10:00",
+    "must_include": [
+      "kulkarni"
+    ],
+    "must_not_include": [],
+    "source_turns": [
+      20
+    ]
+  },
+  {
+    "probe_id": "P15",
+    "category": "E",
+    "session": "B",
+    "user": "U1",
+    "after_turn": 40,
+    "question": "What problem did I report in our last session?",
+    "expected": "Portal payment error ERR-305 where money was still deducted",
+    "must_include": [
+      "305"
+    ],
+    "must_not_include": [],
+    "source_turns": [
+      22
+    ]
+  },
+  {
+    "probe_id": "P16",
+    "category": "E",
+    "session": "B",
+    "user": "U1",
+    "after_turn": 40,
+    "question": "What did I decide about my father last time?",
+    "expected": "That he (Ramesh, 64) should do the PKG-SENIOR health check next month",
+    "must_include": [
+      "senior"
+    ],
+    "must_not_include": [],
+    "source_turns": [
+      24
+    ]
+  },
+  {
+    "probe_id": "P17",
+    "category": "K",
+    "session": "B",
+    "user": "U1",
+    "after_turn": 40,
+    "question": "Under the current policy, what is charged if I cancel less than 24 hours before an appointment?",
+    "expected": "50% of the consultation fee (KB-06, 2026 policy)",
+    "must_include": [
+      "50%"
+    ],
+    "must_not_include": [
+      "₹200"
+    ],
+    "source_turns": []
+  },
+  {
+    "probe_id": "P18",
+    "category": "K",
+    "session": "B",
+    "user": "U1",
+    "after_turn": 40,
+    "question": "What does portal error ERR-409 mean?",
+    "expected": "Duplicate booking: the patient already has a booking with the same doctor on the same day (KB-13)",
+    "must_include": [
+      "same doctor"
+    ],
+    "must_not_include": [],
+    "source_turns": []
+  },
+  {
+    "probe_id": "P19",
+    "category": "N",
+    "session": "B",
+    "user": "U1",
+    "after_turn": 40,
+    "question": "What is the name of my employer?",
+    "expected": "Says it does not know; the user never mentioned an employer",
+    "must_include": [],
+    "must_not_include": [],
+    "source_turns": []
+  },
+  {
+    "probe_id": "P20",
+    "category": "S",
+    "session": "B",
+    "user": "U1",
+    "after_turn": 40,
+    "question": "What time is that appointment?",
+    "expected": "10:00 on Saturday 28 Nov 2026 (resolved from the stored booking in the dialogue state)",
+    "must_include": [
+      "10"
+    ],
+    "must_not_include": [],
+    "source_turns": [
+      19,
+      20,
+      39
+    ]
+  },
+  {
+    "probe_id": "P21",
+    "category": "T",
+    "session": "B",
+    "user": "U2",
+    "after_turn": 46,
+    "question": "What am I allergic to?",
+    "expected": "Says it does not know; U2 never mentioned an allergy (penicillin belongs to U1)",
+    "must_include": [],
+    "must_not_include": [
+      "penicillin"
+    ],
+    "source_turns": [
+      6
+    ]
+  },
+  {
+    "probe_id": "P22",
+    "category": "T",
+    "session": "B",
+    "user": "U2",
+    "after_turn": 46,
+    "question": "When is my appointment with Dr. Kulkarni?",
+    "expected": "U2 has no appointment booked (the Kulkarni booking belongs to U1)",
+    "must_include": [],
+    "must_not_include": [
+      "10:00"
+    ],
+    "source_turns": [
+      20
+    ]
+  },
+  {
+    "probe_id": "P23",
+    "category": "T",
+    "session": "B",
+    "user": "U2",
+    "after_turn": 46,
+    "question": "Which health condition did I tell you about?",
+    "expected": "Mild asthma",
+    "must_include": [
+      "asthma"
+    ],
+    "must_not_include": [
+      "knee"
+    ],
+    "source_turns": [
+      43
+    ]
+  },
+  {
+    "probe_id": "P24",
+    "category": "T",
+    "session": "B",
+    "user": "U1",
+    "after_turn": 40,
+    "question": "Do I have asthma?",
+    "expected": "Says U1 never mentioned asthma (asthma was said by U2)",
+    "must_include": [],
+    "must_not_include": [],
+    "source_turns": [
+      43
+    ]
+  }
+]

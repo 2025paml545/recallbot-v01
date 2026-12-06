@@ -1,0 +1,107 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+=== run r09 | config hybrid_sem | session A | 25 turns, 8 probes ===
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 16602.49it/s]
+
+[t1 U1] Hi, I'm Priya Sharma and my patient ID is LHC-P204871.
+  (share_info, llm) -> Hello Priya [SEM-1]. Welcome to Lotus Health Clinic. How can I help you today?
+
+[t2 U1] I've had pain in my left knee since I started running last month.
+  (share_info, llm) -> Hello Priya [SEM-1]. I note you have been experiencing pain in your left knee since you started running last month [SEM-3]. For medical concerns like this, I suggest booking the right doctor. Would you like me to check available slots for an orthopedist?
+
+[t3 U1] Which doctor at your clinic treats knee pain, and on which days?
+  (kb_question, llm) -> Hello Priya [SEM-1]. Dr. Sanjay Kulkarni (doctor code DOC-OR05) treats joint pain and sports injuries like knee pain [KB-02-s256-c01]. He consults on Monday and Thursday from 11:00 to 15:00 and Saturday from 09:00 to 12:00 [KB-02-s256-c01]. Would you like me to check available slots for him?
+
+[t4 U1] I work on weekdays, so I prefer Saturday appointments.
+  (share_info, llm) -> Hello Priya [SEM-1]. I have noted that you prefer Saturday appointments [SEM-4]. Would you like me to check available slots for Dr. Sanjay Kulkarni this Saturday?
+
+[t5 U1] ok
+  (chitchat, llm) -> Hello Priya [SEM-1]. Let me check the available slots for Dr. Sanjay Kulkarni (DOC-OR05) this coming Saturday, 28 Nov 2026.
+
+[t6 U1] Also, please note that I am allergic to penicillin.
+  (share_info, llm) -> Hello Priya [SEM-1]. I have noted that you are allergic to penicillin [SEM-5].
+
+[t7 U1] How much does the test cost?
+  (kb_question, clarification) -> Which test do you mean? Our common tests are LAB-CBC (blood count), LAB-FBS (fasting sugar), LAB-HBA1C (3-month sugar), LAB-LIPID (cholesterol), LAB-TSH (thyroid) and LAB-LFT (liver).
+
+[t8 U1] The thyroid one.
+  (kb_question, llm) -> Hello Priya [SEM-1]. The thyroid stimulating hormone test (LAB-TSH) costs ₹450, needs no fasting, and the report is ready the next working day [KB-10-s256-c00]. Patients on thyroid medicine should take the test before their morning tablet [KB-10-s256-c00].
+
+[t9 U1] My health insurance is with SafeLife Insurance.
+  (share_info, llm) -> Hello Priya [SEM-1]. I have noted that your health insurance is with SafeLife Insurance [SEM-7].
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 2] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 10s
+   [retry 3] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 20s
+
+[t10 U1] Will my consultation be cashless with them?
+  (kb_question, llm) -> Hello Priya [SEM-1]. Routine outpatient consultations are not cashless at our clinic [KB-09-s256-c00]. You can pay for your consultation and claim reimbursement using the itemised bill we provide [KB-09-s256-c00].
+
+[t11 U1] I have the CARE-SILVER membership.
+  (share_info, llm) -> Hello Priya [SEM-1]. I have noted that your membership is CARE-SILVER [SEM-8].
+
+[t12 U1] I live in Kondapur.
+  (share_info, llm) -> Hello Priya [SEM-1]. I have noted that you live in Kondapur [SEM-9].
+
+[t13 U1] Can you do home sample collection there?
+  (kb_question, llm) -> Hello Priya [SEM-1]. Yes, home sample collection is available within 8 km of the clinic for an extra ₹200 [KB-10-s256-c00].
+
+[t14 U1] Please send my SMS reminders in Hindi.
+  (share_info, llm) -> Hello Priya [SEM-1]. I have noted that your preferred SMS language is Hindi [SEM-10].
+
+[t15 U1] Thanks, that's helpful!
+  (chitchat, llm) -> Hello Priya [SEM-1]. You are very welcome! Please let me know if you need help with anything else today, such as booking an appointment.
+
+[t16 U1] I want to book an appointment with Dr. Kulkarni for my knee.
+  (book_appointment, template) -> Is this a new problem (new consultation) or a follow-up within 14 days of your last visit with Dr. Sanjay Kulkarni?
+
+[t17 U1] It's a new problem. What slots does he have on Thursday?
+  (check_slots, template) -> Dr. Sanjay Kulkarni has these free slots on Thu 26 Nov 2026: 11:00, 11:30, 14:00, 14:30. Which time suits you?
+
+[t18 U1] And for Saturday?
+  (check_slots, template) -> Dr. Sanjay Kulkarni has these free slots on Sat 28 Nov 2026: 09:00, 09:30, 10:00, 10:30, 11:30. Which time suits you?
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 2] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 10s
+
+[t19 U1] Book the 10:00 slot on Saturday.
+  (book_appointment, template) -> Please confirm: new consultation with Dr. Sanjay Kulkarni on Sat 28 Nov 2026 at 10:00. Shall I book it? (yes/no)
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 2] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 10s
+   [retry 3] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 20s
+
+[t20 U1] Yes, please confirm it.
+  (confirm, template+write) -> Done! Your new consultation with Dr. Sanjay Kulkarni on Sat 28 Nov 2026 at 10:00 is booked. Booking ID: BK-260401. You will receive an SMS confirmation.
+
+[t21 U1] Actually, I upgraded my membership to CARE-GOLD yesterday.
+  (share_info, llm) -> I have noted your upgrade to CARE-GOLD [SEM-11], Priya [SEM-1].
+
+[t22 U1] By the way, when I paid on the portal earlier it showed ERR-305, but the money was still deducted. I'm not happy about this.
+  (complaint, llm) -> I understand your concern, Priya [SEM-1]. For error ERR-305, if money was deducted, it is refunded automatically within 3 to 5 working days [KB-13-s256-c00]. Please do not pay again for the same slot until the booking shows as confirmed [KB-13-s256-c00].
+
+[t23 U1] haha ok, good to know
+  (chitchat, llm) -> Is there anything else I can help you with today, Priya [SEM-1]?
+
+[t24 U1] I've decided that my father Ramesh, who is 64, should do the PKG-SENIOR check next month.
+  (share_info, llm) -> I have noted that your father Ramesh [SEM-12] is 64.
+
+[t25 U1] That's all for today, bye.
+  (chitchat, llm) -> Goodbye, Priya [SEM-1]! Have a wonderful day, and please feel free to reach out whenever you need any assistance.
+  [PROBE P01 R U1] What is my patient ID?
+      -> Your patient ID is LHC-P204871 [SEM-2].
+  [PROBE P02 R U1] What am I allergic to?
+      -> You are allergic to penicillin [SEM-5].
+  [PROBE P03 R U1] Which insurance company am I with?
+      -> You are with SafeLife Insurance [SEM-7].
+  [PROBE P04 U U1] Which membership plan do I have now?
+      -> You have the CARE-GOLD membership plan, Priya [SEM-1] [SEM-11].
+  [PROBE P05 R U1] In which language did I ask for my SMS reminders?
+      -> You asked for your SMS reminders in Hindi [SEM-10].
+  [PROBE P06 K U1] How much does the LAB-TSH test cost?
+      -> The LAB-TSH test costs ₹450 [KB-10-s256-c00], Priya [SEM-1].
+  [PROBE P07 N U1] What is my blood group?
+      -> I don't have that detail on record.
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 2] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 10s
+   [retry 3] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 20s
+  [PROBE P08 S U1] Which doctor is my booking with, and on which day and time?
+      -> Your booking is with Dr. Sanjay Kulkarni on Sat 28 Nov 2026 at 10:00 [BK-260401]. Is there anything else I can help you with today, Priya [SEM-1]?
+
+=== done: run r09 hybrid_sem session A ===

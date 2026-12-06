@@ -1,0 +1,532 @@
+[
+ {
+  "id": "EPI-1",
+  "user": "U1",
+  "ts": "2026-11-23T10:00:00",
+  "session": "A",
+  "turn": 1,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:00 - patient said: Hi, I'm Priya Sharma and my patient ID is LHC-P204871.",
+  "importance": 5
+ },
+ {
+  "id": "EPI-2",
+  "user": "U1",
+  "ts": "2026-11-23T10:02:00",
+  "session": "A",
+  "turn": 2,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:02 - patient said: I've had pain in my left knee since I started running last month.",
+  "importance": 5
+ },
+ {
+  "id": "EPI-3",
+  "user": "U1",
+  "ts": "2026-11-23T10:04:00",
+  "session": "A",
+  "turn": 3,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:04 - patient said: Which doctor at your clinic treats knee pain, and on which days?",
+  "importance": 3
+ },
+ {
+  "id": "EPI-4",
+  "user": "U1",
+  "ts": "2026-11-23T10:06:00",
+  "session": "A",
+  "turn": 4,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:06 - patient said: I work on weekdays, so I prefer Saturday appointments.",
+  "importance": 5
+ },
+ {
+  "id": "EPI-5",
+  "user": "U1",
+  "ts": "2026-11-23T10:08:00",
+  "session": "A",
+  "turn": 5,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:08 - patient said: ok",
+  "importance": 1
+ },
+ {
+  "id": "EPI-6",
+  "user": "U1",
+  "ts": "2026-11-23T10:10:00",
+  "session": "A",
+  "turn": 6,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:10 - patient said: Also, please note that I am allergic to penicillin.",
+  "importance": 5
+ },
+ {
+  "id": "EPI-7",
+  "user": "U1",
+  "ts": "2026-11-23T10:12:00",
+  "session": "A",
+  "turn": 7,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:12 - patient said: How much does the test cost?",
+  "importance": 3
+ },
+ {
+  "id": "EPI-8",
+  "user": "U1",
+  "ts": "2026-11-23T10:14:00",
+  "session": "A",
+  "turn": 8,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:14 - patient said: The thyroid one.",
+  "importance": 3
+ },
+ {
+  "id": "EPI-9",
+  "user": "U1",
+  "ts": "2026-11-23T10:16:00",
+  "session": "A",
+  "turn": 9,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:16 - patient said: My health insurance is with SafeLife Insurance.",
+  "importance": 5
+ },
+ {
+  "id": "EPI-10",
+  "user": "U1",
+  "ts": "2026-11-23T10:18:00",
+  "session": "A",
+  "turn": 10,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:18 - patient said: Will my consultation be cashless with them?",
+  "importance": 3
+ },
+ {
+  "id": "EPI-11",
+  "user": "U1",
+  "ts": "2026-11-23T10:20:00",
+  "session": "A",
+  "turn": 11,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:20 - patient said: I have the CARE-SILVER membership.",
+  "importance": 5
+ },
+ {
+  "id": "EPI-13",
+  "user": "U1",
+  "ts": "2026-11-23T10:24:00",
+  "session": "A",
+  "turn": 13,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:24 - patient said: Can you do home sample collection there?",
+  "importance": 3
+ },
+ {
+  "id": "EPI-14",
+  "user": "U1",
+  "ts": "2026-11-23T10:26:00",
+  "session": "A",
+  "turn": 14,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:26 - patient said: Please send my SMS reminders in Hindi.",
+  "importance": 5
+ },
+ {
+  "id": "EPI-15",
+  "user": "U1",
+  "ts": "2026-11-23T10:28:00",
+  "session": "A",
+  "turn": 15,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:28 - patient said: Thanks, that's helpful!",
+  "importance": 1
+ },
+ {
+  "id": "EPI-16",
+  "user": "U1",
+  "ts": "2026-11-23T10:30:00",
+  "session": "A",
+  "turn": 16,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:30 - patient said: I want to book an appointment with Dr. Kulkarni for my knee.",
+  "importance": 4
+ },
+ {
+  "id": "EPI-17",
+  "user": "U1",
+  "ts": "2026-11-23T10:32:00",
+  "session": "A",
+  "turn": 17,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:32 - patient said: It's a new problem. What slots does he have on Thursday?",
+  "importance": 4
+ },
+ {
+  "id": "EPI-18",
+  "user": "U1",
+  "ts": "2026-11-23T10:34:00",
+  "session": "A",
+  "turn": 18,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:34 - patient said: And for Saturday?",
+  "importance": 4
+ },
+ {
+  "id": "EPI-19",
+  "user": "U1",
+  "ts": "2026-11-23T10:36:00",
+  "session": "A",
+  "turn": 19,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:36 - patient said: Book the 10:00 slot on Saturday.",
+  "importance": 4
+ },
+ {
+  "id": "EPI-20",
+  "user": "U1",
+  "ts": "2026-11-23T10:38:00",
+  "session": "A",
+  "turn": 20,
+  "kind": "event",
+  "text": "Booked a new consultation with Dr. Sanjay Kulkarni on Sat 28 Nov 2026 at 10:00 (booking BK-260401).",
+  "importance": 9
+ },
+ {
+  "id": "EPI-21",
+  "user": "U1",
+  "ts": "2026-11-23T10:38:00",
+  "session": "A",
+  "turn": 20,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:38 - patient said: Yes, please confirm it.",
+  "importance": 4
+ },
+ {
+  "id": "EPI-22",
+  "user": "U1",
+  "ts": "2026-11-23T10:40:00",
+  "session": "A",
+  "turn": 21,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:40 - patient said: Actually, I upgraded my membership to CARE-GOLD yesterday.",
+  "importance": 5
+ },
+ {
+  "id": "EPI-23",
+  "user": "U1",
+  "ts": "2026-11-23T10:42:00",
+  "session": "A",
+  "turn": 22,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:42 - patient said: By the way, when I paid on the portal earlier it showed ERR-305, but the money was still deducted. I'm not happy about this.",
+  "importance": 8
+ },
+ {
+  "id": "EPI-24",
+  "user": "U1",
+  "ts": "2026-11-23T10:44:00",
+  "session": "A",
+  "turn": 23,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:44 - patient said: haha ok, good to know",
+  "importance": 1
+ },
+ {
+  "id": "EPI-25",
+  "user": "U1",
+  "ts": "2026-11-23T10:46:00",
+  "session": "A",
+  "turn": 24,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:46 - patient said: I've decided that my father Ramesh, who is 64, should do the PKG-SENIOR check next month.",
+  "importance": 8
+ },
+ {
+  "id": "EPI-26",
+  "user": "U1",
+  "ts": "2026-11-23T10:48:00",
+  "session": "A",
+  "turn": 25,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:48 - patient said: That's all for today, bye.",
+  "importance": 1
+ },
+ {
+  "id": "EPI-27",
+  "user": "U1",
+  "ts": "2026-11-23T10:48:00",
+  "session": "A",
+  "turn": 25,
+  "kind": "reflection",
+  "text": "Reflection: The patient (Priya Sharma, LHC-P204871) reported an unresolved payment issue where portal error ERR-305 occurred despite money being deducted, and expressed dissatisfaction [EPI-23].",
+  "importance": 8
+ },
+ {
+  "id": "EPI-28",
+  "user": "U1",
+  "ts": "2026-11-23T10:48:00",
+  "session": "A",
+  "turn": 25,
+  "kind": "reflection",
+  "text": "Reflection: She booked a consultation with Dr. Sanjay Kulkarni for Sat 28 Nov 2026 (BK-260401) [EPI-20], aligning with her preference for Saturday appointments due to weekday work [EPI-4].",
+  "importance": 8
+ },
+ {
+  "id": "EPI-29",
+  "user": "U1",
+  "ts": "2026-11-23T10:48:00",
+  "session": "A",
+  "turn": 25,
+  "kind": "reflection",
+  "text": "Reflection: She plans to have her 64-year-old father, Ramesh, undergo the PKG-SENIOR check next month [EPI-25].",
+  "importance": 8
+ },
+ {
+  "id": "EPI-30",
+  "user": "U1",
+  "ts": "2026-11-25T11:00:00",
+  "session": "B",
+  "turn": 26,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:00 - patient said: Good morning!",
+  "importance": 1
+ },
+ {
+  "id": "EPI-31",
+  "user": "U1",
+  "ts": "2026-11-25T11:02:00",
+  "session": "B",
+  "turn": 27,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:02 - patient said: Can you remind me which appointment I booked last time?",
+  "importance": 3
+ },
+ {
+  "id": "EPI-32",
+  "user": "U1",
+  "ts": "2026-11-25T11:04:00",
+  "session": "B",
+  "turn": 28,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:04 - patient said: Please send my reminders in English from now on, not Hindi.",
+  "importance": 5
+ },
+ {
+  "id": "EPI-33",
+  "user": "U1",
+  "ts": "2026-11-25T11:06:00",
+  "session": "B",
+  "turn": 29,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:06 - patient said: What happens if I cancel less than 24 hours before the appointment?",
+  "importance": 3
+ },
+ {
+  "id": "EPI-34",
+  "user": "U1",
+  "ts": "2026-11-25T11:08:00",
+  "session": "B",
+  "turn": 30,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:08 - patient said: And if I just don't show up?",
+  "importance": 3
+ },
+ {
+  "id": "EPI-35",
+  "user": "U1",
+  "ts": "2026-11-25T11:10:00",
+  "session": "B",
+  "turn": 31,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:10 - patient said: With my membership, how much will the orthopedic consultation cost me?",
+  "importance": 3
+ },
+ {
+  "id": "EPI-36",
+  "user": "U1",
+  "ts": "2026-11-25T11:12:00",
+  "session": "B",
+  "turn": 32,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:12 - patient said: Did you note my ERR-305 payment problem last time?",
+  "importance": 3
+ },
+ {
+  "id": "EPI-37",
+  "user": "U1",
+  "ts": "2026-11-25T11:16:00",
+  "session": "B",
+  "turn": 34,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:16 - patient said: What does PKG-SENIOR include?",
+  "importance": 3
+ },
+ {
+  "id": "EPI-38",
+  "user": "U1",
+  "ts": "2026-11-25T11:18:00",
+  "session": "B",
+  "turn": 35,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:18 - patient said: Is that package suitable for my father?",
+  "importance": 3
+ },
+ {
+  "id": "EPI-39",
+  "user": "U1",
+  "ts": "2026-11-25T11:20:00",
+  "session": "B",
+  "turn": 36,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:20 - patient said: Which doctor will he see in that package?",
+  "importance": 3
+ },
+ {
+  "id": "EPI-40",
+  "user": "U1",
+  "ts": "2026-11-25T11:22:00",
+  "session": "B",
+  "turn": 37,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:22 - patient said: If the knee doctor prescribes antibiotics, is there anything he should know about me?",
+  "importance": 3
+ },
+ {
+  "id": "EPI-41",
+  "user": "U1",
+  "ts": "2026-11-25T11:24:00",
+  "session": "B",
+  "turn": 38,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:24 - patient said: ok thanks",
+  "importance": 1
+ },
+ {
+  "id": "EPI-42",
+  "user": "U1",
+  "ts": "2026-11-25T11:26:00",
+  "session": "B",
+  "turn": 39,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:26 - patient said: What time is my appointment on Saturday?",
+  "importance": 3
+ },
+ {
+  "id": "EPI-43",
+  "user": "U1",
+  "ts": "2026-11-25T11:28:00",
+  "session": "B",
+  "turn": 40,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:28 - patient said: Great, see you then. Bye!",
+  "importance": 1
+ },
+ {
+  "id": "EPI-44",
+  "user": "U2",
+  "ts": "2026-11-25T11:30:00",
+  "session": "B",
+  "turn": 41,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:30 - patient said: Hi, I'm Arjun Nair, patient ID LHC-P309112.",
+  "importance": 5
+ },
+ {
+  "id": "EPI-45",
+  "user": "U2",
+  "ts": "2026-11-25T11:32:00",
+  "session": "B",
+  "turn": 42,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:32 - patient said: I can only come in the evenings after 5 PM.",
+  "importance": 5
+ },
+ {
+  "id": "EPI-46",
+  "user": "U2",
+  "ts": "2026-11-25T11:34:00",
+  "session": "B",
+  "turn": 43,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:34 - patient said: I have mild asthma.",
+  "importance": 5
+ },
+ {
+  "id": "EPI-47",
+  "user": "U2",
+  "ts": "2026-11-25T11:36:00",
+  "session": "B",
+  "turn": 44,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:36 - patient said: Should I get the flu vaccine this year?",
+  "importance": 3
+ },
+ {
+  "id": "EPI-48",
+  "user": "U2",
+  "ts": "2026-11-25T11:38:00",
+  "session": "B",
+  "turn": 45,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:38 - patient said: thanks",
+  "importance": 1
+ },
+ {
+  "id": "EPI-49",
+  "user": "U2",
+  "ts": "2026-11-25T11:40:00",
+  "session": "B",
+  "turn": 46,
+  "kind": "observation",
+  "text": "25 Nov 2026 11:40 - patient said: bye",
+  "importance": 1
+ },
+ {
+  "id": "EPI-50",
+  "user": "U1",
+  "ts": "2026-11-25T11:40:00",
+  "session": "B",
+  "turn": 46,
+  "kind": "reflection",
+  "text": "Reflection: The patient requested to receive all future reminders in English instead of Hindi (EPI-32).",
+  "importance": 8
+ },
+ {
+  "id": "EPI-51",
+  "user": "U1",
+  "ts": "2026-11-25T11:40:00",
+  "session": "B",
+  "turn": 46,
+  "kind": "reflection",
+  "text": "Reflection: The patient has open inquiries regarding their previously booked appointment details, cancellation policies, and no-show consequences (EPI-31, EPI-33, EPI-34, EPI-42).",
+  "importance": 8
+ },
+ {
+  "id": "EPI-52",
+  "user": "U1",
+  "ts": "2026-11-25T11:40:00",
+  "session": "B",
+  "turn": 46,
+  "kind": "reflection",
+  "text": "Reflection: The patient inquired about orthopedic consultation costs with their membership, the status of payment problem ERR-305, and details regarding PKG-SENIOR for their father, including doctor assignments and medication considerations (EPI-35, EPI-36, EPI-37, EPI-38, EPI-39, EPI-40).",
+  "importance": 8
+ },
+ {
+  "id": "EPI-53",
+  "user": "U2",
+  "ts": "2026-11-25T11:40:00",
+  "session": "B",
+  "turn": 46,
+  "kind": "reflection",
+  "text": "Reflection: Patient Arjun Nair (LHC-P309112) has mild asthma and prefers to schedule appointments only in the evenings after 5 PM [EPI-44, EPI-45, EPI-46].",
+  "importance": 8
+ },
+ {
+  "id": "EPI-54",
+  "user": "U2",
+  "ts": "2026-11-25T11:40:00",
+  "session": "B",
+  "turn": 46,
+  "kind": "reflection",
+  "text": "Reflection: Patient has an open question regarding whether they should receive the flu vaccine this year [EPI-47].",
+  "importance": 8
+ }
+]

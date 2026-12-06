@@ -1,0 +1,85 @@
+=== run r04 | config full | session A | 25 turns, 8 probes ===
+
+[t1 U1] Hi, I'm Priya Sharma and my patient ID is LHC-P204871.
+  (share_info, llm) -> Hello Priya, welcome to Lotus Health Clinic. How can I help you today?
+
+[t2 U1] I've had pain in my left knee since I started running last month.
+  (share_info, llm) -> I understand you've been experiencing left knee pain since starting running. As I cannot diagnose conditions or prescribe treatments, I suggest booking a consultation with our orthopedist to get it checked. Would you like me to help you schedule an appointment?
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/YOUR_BITS_ID_V01_MP1/src/run_session.py", line 37, in <module>
+    reply, info = bot.handle(t["user"], t["turn"], t["text"], now)
+                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/YOUR_BITS_ID_V01_MP1/src/dialogue_manager.py", line 108, in handle
+    reply, rep = self._llm_reply(user, st, stm, text, intent, ctx, now)
+                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/YOUR_BITS_ID_V01_MP1/src/dialogue_manager.py", line 198, in _llm_reply
+    kb_hits = search_kb(self.kb, query, ctx, k=4) if (self.kb and intent in ("kb_question", "complaint")) else None
+              ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/YOUR_BITS_ID_V01_MP1/src/tools.py", line 15, in search_kb
+    hits = retriever.search(query, method="hybrid", k=k, as_of=as_of, log=emb_log)
+  File "/content/drive/MyDrive/YOUR_BITS_ID_V01_MP1/src/retriever.py", line 48, in search
+    qvec = embed([query], **(log or {}))[0]
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/YOUR_BITS_ID_V01_MP1/src/common.py", line 58, in embed
+    model = get_embedder()
+  File "/content/drive/MyDrive/YOUR_BITS_ID_V01_MP1/src/common.py", line 50, in get_embedder
+    from sentence_transformers import SentenceTransformer
+  File "/usr/local/lib/python3.13/dist-packages/sentence_transformers/__init__.py", line 15, in <module>
+    from sentence_transformers.base.sampler import DefaultBatchSampler, MultiDatasetDefaultBatchSampler
+  File "/usr/local/lib/python3.13/dist-packages/sentence_transformers/base/__init__.py", line 4, in <module>
+    from .model import BaseModel
+  File "/usr/local/lib/python3.13/dist-packages/sentence_transformers/base/model.py", line 33, in <module>
+    from sentence_transformers.base.modules import Module, Router, Transformer
+  File "/usr/local/lib/python3.13/dist-packages/sentence_transformers/base/modules/__init__.py", line 7, in <module>
+    from .transformer import Transformer
+  File "/usr/local/lib/python3.13/dist-packages/sentence_transformers/base/modules/transformer.py", line 101, in <module>
+    from transformers import TimmWrapperConfig
+  File "<frozen importlib._bootstrap>", line 1429, in _handle_fromlist
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py", line 2722, in __getattr__
+    module = self._get_module(self._class_to_module[name])
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py", line 2951, in _get_module
+    return importlib.import_module("." + module_name, self.__name__)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/timm_wrapper/configuration_timm_wrapper.py", line 26, in <module>
+    from timm.data import ImageNetInfo, infer_imagenet_subset
+  File "/usr/local/lib/python3.13/dist-packages/timm/__init__.py", line 8, in <module>
+    from .models import (
+    ...<9 lines>...
+    )
+  File "/usr/local/lib/python3.13/dist-packages/timm/models/__init__.py", line 1, in <module>
+    from .beit import *
+  File "/usr/local/lib/python3.13/dist-packages/timm/models/beit.py", line 53, in <module>
+    from timm.data import IMAGENET_DEFAULT_MEAN, IMAGENET_DEFAULT_STD
+  File "/usr/local/lib/python3.13/dist-packages/timm/data/__init__.py", line 6, in <module>
+    from .dataset import ImageDataset, IterableImageDataset, AugMixDataset
+  File "/usr/local/lib/python3.13/dist-packages/timm/data/dataset.py", line 14, in <module>
+    from .readers import create_reader
+  File "/usr/local/lib/python3.13/dist-packages/timm/data/readers/__init__.py", line 1, in <module>
+    from .reader_factory import create_reader
+  File "/usr/local/lib/python3.13/dist-packages/timm/data/readers/reader_factory.py", line 4, in <module>
+    from .reader_image_folder import ReaderImageFolder
+  File "/usr/local/lib/python3.13/dist-packages/timm/data/readers/reader_image_folder.py", line 11, in <module>
+    from timm.utils.misc import natural_key
+  File "/usr/local/lib/python3.13/dist-packages/timm/utils/__init__.py", line 16, in <module>
+    from .summary import update_summary, get_outdir, trim_summary
+  File "/usr/local/lib/python3.13/dist-packages/timm/utils/summary.py", line 10, in <module>
+    import wandb
+  File "/usr/local/lib/python3.13/dist-packages/wandb/__init__.py", line 22, in <module>
+    from wandb.sdk.lib import wb_logging as _wb_logging
+  File "/usr/local/lib/python3.13/dist-packages/wandb/sdk/__init__.py", line 24, in <module>
+    from . import wandb_helper as helper
+  File "/usr/local/lib/python3.13/dist-packages/wandb/sdk/wandb_helper.py", line 6, in <module>
+    from .lib import config_util
+  File "/usr/local/lib/python3.13/dist-packages/wandb/sdk/lib/config_util.py", line 12, in <module>
+    from . import filesystem
+  File "/usr/local/lib/python3.13/dist-packages/wandb/sdk/lib/filesystem.py", line 19, in <module>
+    from wandb.sdk.wandb_settings import Settings
+  File "/usr/local/lib/python3.13/dist-packages/wandb/sdk/wandb_settings.py", line 32, in <module>
+    from wandb.proto import wandb_settings_pb2
+  File "<frozen importlib._bootstrap>", line 1366, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 417, in __enter__
+  File "<frozen importlib._bootstrap>", line 432, in _get_module_lock
+KeyboardInterrupt

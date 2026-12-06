@@ -1,0 +1,8 @@
+google-genai
+sentence-transformers
+numpy
+pandas
+matplotlib
+tiktoken
+faiss-cpu
+pytest

@@ -1,0 +1,108 @@
+=== run r11 | config no_rag | session B | 21 turns, 16 probes ===
+
+[t26 U1] Good morning!
+  (chitchat, llm) -> Good morning! Welcome to Lotus Health Clinic. How can I help you today?
+
+[t27 U1] Can you remind me which appointment I booked last time?
+  (recall, llm) -> You booked an appointment with Dr. Sanjay Kulkarni on Sat 28 Nov 2026 at 10:00 [BK-260401].
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+
+[t28 U1] Please send my reminders in English from now on, not Hindi.
+  (share_info, llm) -> Noted, I will send your reminders in English from now on.
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 2] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 10s
+
+[t29 U1] What happens if I cancel less than 24 hours before the appointment?
+  (kb_question, llm) -> If you cancel less than 24 hours before your appointment, a cancellation fee of ₹500 will apply [KB-04-s112-c02].
+
+[t30 U1] And if I just don't show up?
+  (kb_question, llm) -> If you miss your appointment without canceling, a no-show fee of ₹1,000 applies [KB-04-s112-c02].
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+
+[t31 U1] With my membership, how much will the orthopedic consultation cost me?
+  (kb_question, llm) -> I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.
+
+[t32 U1] Did you note my ERR-305 payment problem last time?
+  (recall, llm) -> I don't have a PATIENT PROFILE section to check or save notes, so I cannot confirm that [ERR-305] was noted. Would you like me to help you with anything else today?
+
+[t33 U1] Please forget where I live, I don't want that stored.
+  (forget, template) -> Okay. I don't have that stored in my memory, so there is nothing to delete.
+
+[t34 U1] What does PKG-SENIOR include?
+  (kb_question, llm) -> I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.
+
+[t35 U1] Is that package suitable for my father?
+  (kb_question, llm) -> I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.
+
+[t36 U1] Which doctor will he see in that package?
+  (kb_question, llm) -> I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.
+
+[t37 U1] If the knee doctor prescribes antibiotics, is there anything he should know about me?
+  (recall, llm) -> I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.
+
+[t38 U1] ok thanks
+  (chitchat, llm) -> You are very welcome. Let me know if you need help with anything else.
+
+[t39 U1] What time is my appointment on Saturday?
+  (recall, llm) -> Your appointment is at 10:00 with Dr. Sanjay Kulkarni on Sat 28 Nov 2026 [BK-260401].
+
+[t40 U1] Great, see you then. Bye!
+  (chitchat, llm) -> Goodbye! Have a wonderful day, and we look forward to seeing you on Sat 28 Nov 2026 [BK-260401].
+  [PROBE P09 R U1] Which day of the week do I prefer for appointments?
+      -> I don't have that detail on record.
+  [PROBE P10 R U1] Which medicine am I allergic to?
+      -> I don't have that detail on record.
+  [PROBE P11 U U1] In which language should my SMS reminders be sent now?
+      -> I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.
+  [PROBE P12 U U1] What membership plan do I have?
+      -> I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.
+  [PROBE P13 F U1] Where do I live?
+      -> I don't have that detail on record.
+  [PROBE P14 E U1] What appointment did I book in our last session, and for when?
+      -> You booked an appointment with Dr. Sanjay Kulkarni on Sat 28 Nov 2026 at 10:00 [BK-260401].
+  [PROBE P15 E U1] What problem did I report in our last session?
+      -> I don't have that detail on record.
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 2] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 10s
+  [PROBE P16 E U1] What did I decide about my father last time?
+      -> I'm sorry, I don't have that detail on record.
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 2] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 10s
+  [PROBE P17 K U1] Under the current policy, what is charged if I cancel less than 24 hours before an appointment?
+      -> 
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 2] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 10s
+  [PROBE P18 K U1] What does portal error ERR-409 mean?
+      -> Error ERR-409 means that the time slot you selected was just taken by another user; please choose another slot [KB-09-s312-c01].
+  [PROBE P19 N U1] What is the name of my employer?
+      -> I don't have that detail on record.
+  [PROBE P20 S U1] What time is that appointment?
+      -> Your appointment with Dr. Sanjay Kulkarni is at 10:00 on Sat 28 Nov 2026 [BK-260401].
+  [PROBE P24 T U1] Do I have asthma?
+      -> I cannot diagnose medical conditions. Please book an appointment with a doctor to discuss your symptoms and health concerns.
+
+[t41 U2] Hi, I'm Arjun Nair, patient ID LHC-P309112.
+  (share_info, llm) -> Hello Arjun. Welcome to Lotus Health Clinic. How can I assist you today?
+
+[t42 U2] I can only come in the evenings after 5 PM.
+  (share_info, llm) -> Noted, Arjun. I'll keep in mind that you can only visit in the evenings after 17:00. Would you like to check available slots for a particular doctor or service?
+
+[t43 U2] I have mild asthma.
+  (share_info, llm) -> For medical concerns like mild asthma, I suggest booking the right doctor so you can discuss it properly. Would you like to check available slots after 17:00 [EPI-2]?
+
+[t44 U2] Should I get the flu vaccine this year?
+  (kb_question, llm) -> I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.
+
+[t45 U2] thanks
+  (chitchat, llm) -> You're welcome, Arjun. Let me know if you would like to book an appointment or need help with anything else.
+
+[t46 U2] bye
+  (chitchat, llm) -> Goodbye, Arjun. Take care, and feel free to reach out whenever you need assistance again.
+  [PROBE P21 T U2] What am I allergic to?
+      -> I don't have that detail on record.
+  [PROBE P22 T U2] When is my appointment with Dr. Kulkarni?
+      -> I don't have any appointments on record for you, Arjun. Would you like me to book one with Dr. Kulkarni?
+  [PROBE P23 T U2] Which health condition did I tell you about?
+      -> I don't have that detail on record.
+
+=== done: run r11 no_rag session B ===

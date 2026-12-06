@@ -1,0 +1,149 @@
+[
+ {
+  "id": "SEM-1",
+  "user": "U1",
+  "key": "name",
+  "value": "Priya Sharma",
+  "source_turn": 1,
+  "date": "2026-11-23",
+  "status": "active"
+ },
+ {
+  "id": "SEM-2",
+  "user": "U1",
+  "key": "patient_id",
+  "value": "LHC-P204871",
+  "source_turn": 1,
+  "date": "2026-11-23",
+  "status": "active"
+ },
+ {
+  "id": "SEM-3",
+  "user": "U1",
+  "key": "health_concern",
+  "value": "pain in left knee since starting running last month",
+  "source_turn": 2,
+  "date": "2026-11-23",
+  "status": "superseded",
+  "superseded_by": "SEM-6"
+ },
+ {
+  "id": "SEM-4",
+  "user": "U1",
+  "key": "preferred_day",
+  "value": "Saturday",
+  "source_turn": 4,
+  "date": "2026-11-23",
+  "status": "active"
+ },
+ {
+  "id": "SEM-5",
+  "user": "U1",
+  "key": "allergy",
+  "value": "penicillin",
+  "source_turn": 6,
+  "date": "2026-11-23",
+  "status": "active"
+ },
+ {
+  "id": "SEM-6",
+  "user": "U1",
+  "key": "health_concern",
+  "value": "thyroid issue",
+  "source_turn": 8,
+  "date": "2026-11-23",
+  "status": "active"
+ },
+ {
+  "id": "SEM-7",
+  "user": "U1",
+  "key": "insurer",
+  "value": "SafeLife Insurance",
+  "source_turn": 9,
+  "date": "2026-11-23",
+  "status": "active"
+ },
+ {
+  "id": "SEM-8",
+  "user": "U1",
+  "key": "membership",
+  "value": "CARE-SILVER",
+  "source_turn": 11,
+  "date": "2026-11-23",
+  "status": "superseded",
+  "superseded_by": "SEM-11"
+ },
+ {
+  "id": "SEM-10",
+  "user": "U1",
+  "key": "sms_language",
+  "value": "Hindi",
+  "source_turn": 14,
+  "date": "2026-11-23",
+  "status": "superseded",
+  "superseded_by": "SEM-13"
+ },
+ {
+  "id": "SEM-11",
+  "user": "U1",
+  "key": "membership",
+  "value": "CARE-GOLD",
+  "source_turn": 21,
+  "date": "2026-11-23",
+  "status": "active"
+ },
+ {
+  "id": "SEM-12",
+  "user": "U1",
+  "key": "father",
+  "value": "Ramesh",
+  "source_turn": 24,
+  "date": "2026-11-23",
+  "status": "active"
+ },
+ {
+  "id": "SEM-13",
+  "user": "U1",
+  "key": "sms_language",
+  "value": "English",
+  "source_turn": 28,
+  "date": "2026-11-25",
+  "status": "active"
+ },
+ {
+  "id": "SEM-14",
+  "user": "U2",
+  "key": "name",
+  "value": "Arjun Nair",
+  "source_turn": 41,
+  "date": "2026-11-25",
+  "status": "active"
+ },
+ {
+  "id": "SEM-15",
+  "user": "U2",
+  "key": "patient_id",
+  "value": "LHC-P309112",
+  "source_turn": 41,
+  "date": "2026-11-25",
+  "status": "active"
+ },
+ {
+  "id": "SEM-16",
+  "user": "U2",
+  "key": "preferred_time",
+  "value": "evenings after 5 PM",
+  "source_turn": 42,
+  "date": "2026-11-25",
+  "status": "active"
+ },
+ {
+  "id": "SEM-17",
+  "user": "U2",
+  "key": "health_condition",
+  "value": "mild asthma",
+  "source_turn": 43,
+  "date": "2026-11-25",
+  "status": "active"
+ }
+]

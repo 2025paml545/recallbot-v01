@@ -1,0 +1,29 @@
+{
+  "active_version": "1.2",
+  "system_prompt": "system_prompt_v1_2.md",
+  "skills": {
+    "book_appointment": "book_appointment_v1.json"
+  },
+  "history": [
+    {
+      "version": "1.0",
+      "date": "2026-12-05",
+      "note": "first version"
+    },
+    {
+      "version": "1.1",
+      "date": "2026-12-06",
+      "note": "pilot r03: bot invented [SEM-1] and claimed to save facts without semantic memory; added rules 6-8 (cite only given IDs, no false 'noted in profile', no guessed eligibility)"
+    },
+    {
+      "version": "1.1",
+      "date": "2026-12-06",
+      "note": "pilot r03: bot invented [SEM-1] and claimed to save facts without semantic memory; added rules 6-8 (cite only given IDs, no false 'noted in profile', no guessed eligibility)"
+    },
+    {
+      "version": "1.2",
+      "date": "2026-12-06",
+      "note": "r08 t37 attributed the patient's penicillin allergy to her father; added rule 9"
+    }
+  ]
+}

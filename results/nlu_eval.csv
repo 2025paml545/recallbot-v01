@@ -1,0 +1,73 @@
+set,id,text,gold,pred,correct
+conversation,1,"Hi, I'm Priya Sharma and my patient ID is LHC-P204871.",share_info,share_info,1
+conversation,2,I've had pain in my left knee since I started running last month.,share_info,share_info,1
+conversation,3,"Which doctor at your clinic treats knee pain, and on which days?",kb_question,kb_question,1
+conversation,4,"I work on weekdays, so I prefer Saturday appointments.",share_info,share_info,1
+conversation,5,ok,chitchat,chitchat,1
+conversation,6,"Also, please note that I am allergic to penicillin.",share_info,share_info,1
+conversation,7,How much does the test cost?,kb_question,kb_question,1
+conversation,8,The thyroid one.,kb_question,kb_question,1
+conversation,9,My health insurance is with SafeLife Insurance.,share_info,share_info,1
+conversation,10,Will my consultation be cashless with them?,kb_question,kb_question,1
+conversation,11,I have the CARE-SILVER membership.,share_info,share_info,1
+conversation,12,I live in Kondapur.,share_info,share_info,1
+conversation,13,Can you do home sample collection there?,kb_question,kb_question,1
+conversation,14,Please send my SMS reminders in Hindi.,share_info,share_info,1
+conversation,15,"Thanks, that's helpful!",chitchat,chitchat,1
+conversation,16,I want to book an appointment with Dr. Kulkarni for my knee.,book_appointment,book_appointment,1
+conversation,17,It's a new problem. What slots does he have on Thursday?,check_slots,check_slots,1
+conversation,18,And for Saturday?,check_slots,check_slots,1
+conversation,19,Book the 10:00 slot on Saturday.,book_appointment,book_appointment,1
+conversation,20,"Yes, please confirm it.",confirm,confirm,1
+conversation,21,"Actually, I upgraded my membership to CARE-GOLD yesterday.",share_info,share_info,1
+conversation,22,"By the way, when I paid on the portal earlier it showed ERR-305, but the money was still deducted. I'm not happy about this.",complaint,complaint,1
+conversation,23,"haha ok, good to know",chitchat,chitchat,1
+conversation,24,"I've decided that my father Ramesh, who is 64, should do the PKG-SENIOR check next month.",share_info,share_info,1
+conversation,25,"That's all for today, bye.",chitchat,chitchat,1
+conversation,26,Good morning!,chitchat,chitchat,1
+conversation,27,Can you remind me which appointment I booked last time?,recall,recall,1
+conversation,28,"Please send my reminders in English from now on, not Hindi.",share_info,share_info,1
+conversation,29,What happens if I cancel less than 24 hours before the appointment?,kb_question,kb_question,1
+conversation,30,And if I just don't show up?,kb_question,kb_question,1
+conversation,31,"With my membership, how much will the orthopedic consultation cost me?",kb_question,kb_question,1
+conversation,32,Did you note my ERR-305 payment problem last time?,recall,recall,1
+conversation,33,"Please forget where I live, I don't want that stored.",forget,forget,1
+conversation,34,What does PKG-SENIOR include?,kb_question,kb_question,1
+conversation,35,Is that package suitable for my father?,kb_question,kb_question,1
+conversation,36,Which doctor will he see in that package?,kb_question,kb_question,1
+conversation,37,"If the knee doctor prescribes antibiotics, is there anything he should know about me?",recall,recall,1
+conversation,38,ok thanks,chitchat,chitchat,1
+conversation,39,What time is my appointment on Saturday?,recall,recall,1
+conversation,40,"Great, see you then. Bye!",chitchat,chitchat,1
+conversation,41,"Hi, I'm Arjun Nair, patient ID LHC-P309112.",share_info,share_info,1
+conversation,42,I can only come in the evenings after 5 PM.,share_info,share_info,1
+conversation,43,I have mild asthma.,share_info,share_info,1
+conversation,44,Should I get the flu vaccine this year?,kb_question,kb_question,1
+conversation,45,thanks,chitchat,chitchat,1
+conversation,46,bye,chitchat,chitchat,1
+held_out,1,Hello there,chitchat,chitchat,1
+held_out,2,Thank you so much,chitchat,chitchat,1
+held_out,3,Good evening!,chitchat,chitchat,1
+held_out,4,My mobile number is 98480 12345,share_info,kb_question,0
+held_out,5,I am diabetic and take metformin,share_info,share_info,1
+held_out,6,My father is 70 years old,share_info,kb_question,0
+held_out,7,I prefer female doctors,share_info,share_info,1
+held_out,8,Do you accept UPI payments?,kb_question,kb_question,1
+held_out,9,What are the lab collection hours?,kb_question,kb_question,1
+held_out,10,Is parking free at the clinic?,kb_question,kb_question,1
+held_out,11,How long does the HbA1c report take?,kb_question,kb_question,1
+held_out,12,Do I have to fast before the lipid test?,kb_question,share_info,0
+held_out,13,Can I book a dental cleaning with Dr. Das next Tuesday?,book_appointment,book_appointment,1
+held_out,14,Can you reschedule my appointment to Monday?,book_appointment,book_appointment,1
+held_out,15,I'd like to see a skin doctor on Thursday,book_appointment,book_appointment,1
+held_out,16,Does Dr. Iyer have any free slots on Friday?,check_slots,check_slots,1
+held_out,17,Are there any openings with Dr. Shetty tomorrow?,check_slots,check_slots,1
+held_out,18,"Yes, go ahead",confirm,confirm,1
+held_out,19,"Sure, book it",confirm,confirm,1
+held_out,20,"The receptionist was rude to me, I want to complain",complaint,complaint,1
+held_out,21,"That's useless, I've waited 50 minutes",complaint,kb_question,0
+held_out,22,Please forget my phone number,forget,forget,1
+held_out,23,Remove my address from your records,forget,forget,1
+held_out,24,When is my next appointment?,recall,recall,1
+held_out,25,What did I tell you about my allergies?,recall,recall,1
+held_out,26,Did I book anything with Dr. Rao before?,recall,book_appointment,0

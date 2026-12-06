@@ -1,0 +1,61 @@
+{
+  "skill": "book_appointment",
+  "version": "1.0",
+  "updated": "2026-12-05",
+  "required_slots": [
+    "doctor_code",
+    "appt_type",
+    "date",
+    "time"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "name": "identify_doctor",
+      "slot": "doctor_code",
+      "say": "Which doctor or department would you like to see?"
+    },
+    {
+      "step": 2,
+      "name": "appointment_type",
+      "slot": "appt_type",
+      "say": "Is this a new problem (new consultation) or a follow-up within 14 days of your last visit with {doctor_name}?"
+    },
+    {
+      "step": 3,
+      "name": "choose_date",
+      "slot": "date",
+      "say": "Which day would you like to come in? {doctor_name} consults {schedule}."
+    },
+    {
+      "step": 4,
+      "name": "show_slots",
+      "tool": "get_slots",
+      "say": "{doctor_name} has these free slots on {date_str}: {slots}. Which time suits you?"
+    },
+    {
+      "step": 5,
+      "name": "choose_time",
+      "slot": "time",
+      "say": "Which time would you like?"
+    },
+    {
+      "step": 6,
+      "name": "confirm",
+      "say": "Please confirm: {appt_type_name} with {doctor_name} on {date_str} at {time}. Shall I book it? (yes/no)"
+    },
+    {
+      "step": 7,
+      "name": "book",
+      "tool": "book_slot",
+      "requires_confirmation": true,
+      "say": "Done! Your {appt_type_name} with {doctor_name} on {date_str} at {time} is booked. Booking ID: {booking_id}. You will receive an SMS confirmation."
+    }
+  ],
+  "errors": {
+    "slot_taken": "Sorry, {time} on {date_str} is not free. Free slots that day: {slots}.",
+    "no_slots": "{doctor_name} has no free slots on {date_str}. {doctor_name} consults {schedule}. Would another day work?",
+    "not_working_day": "{doctor_name} does not consult on {date_str}. {doctor_name} consults {schedule}.",
+    "declined": "No problem, I have not booked anything. Would you like a different time?"
+  }
+}

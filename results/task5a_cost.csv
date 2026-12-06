@@ -1,0 +1,4 @@
+config,run,in_tok/turn,out_tok/turn,chat_calls/turn,turns/month,$/month no cache,"$/month cache (as built: prefix < min, no hit)",$/month if prefix cached,$/month with 4096-tok cached prefix
+trim,r05,997,28,0.76,6900000,5879,5879,2860,4135
+hybrid_mem (r08),r08,1895,64,0.85,6900000,11459,11459,8091,9513
+hybrid_mem final (r13),r13,2095,70,0.85,6900000,12650,12650,9282,10705

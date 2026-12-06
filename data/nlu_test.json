@@ -1,0 +1,106 @@
+[
+  {
+    "text": "Hello there",
+    "intent": "chitchat"
+  },
+  {
+    "text": "Thank you so much",
+    "intent": "chitchat"
+  },
+  {
+    "text": "Good evening!",
+    "intent": "chitchat"
+  },
+  {
+    "text": "My mobile number is 98480 12345",
+    "intent": "share_info"
+  },
+  {
+    "text": "I am diabetic and take metformin",
+    "intent": "share_info"
+  },
+  {
+    "text": "My father is 70 years old",
+    "intent": "share_info"
+  },
+  {
+    "text": "I prefer female doctors",
+    "intent": "share_info"
+  },
+  {
+    "text": "Do you accept UPI payments?",
+    "intent": "kb_question"
+  },
+  {
+    "text": "What are the lab collection hours?",
+    "intent": "kb_question"
+  },
+  {
+    "text": "Is parking free at the clinic?",
+    "intent": "kb_question"
+  },
+  {
+    "text": "How long does the HbA1c report take?",
+    "intent": "kb_question"
+  },
+  {
+    "text": "Do I have to fast before the lipid test?",
+    "intent": "kb_question"
+  },
+  {
+    "text": "Can I book a dental cleaning with Dr. Das next Tuesday?",
+    "intent": "book_appointment"
+  },
+  {
+    "text": "Can you reschedule my appointment to Monday?",
+    "intent": "book_appointment"
+  },
+  {
+    "text": "I'd like to see a skin doctor on Thursday",
+    "intent": "book_appointment"
+  },
+  {
+    "text": "Does Dr. Iyer have any free slots on Friday?",
+    "intent": "check_slots"
+  },
+  {
+    "text": "Are there any openings with Dr. Shetty tomorrow?",
+    "intent": "check_slots"
+  },
+  {
+    "text": "Yes, go ahead",
+    "intent": "confirm"
+  },
+  {
+    "text": "Sure, book it",
+    "intent": "confirm"
+  },
+  {
+    "text": "The receptionist was rude to me, I want to complain",
+    "intent": "complaint"
+  },
+  {
+    "text": "That's useless, I've waited 50 minutes",
+    "intent": "complaint"
+  },
+  {
+    "text": "Please forget my phone number",
+    "intent": "forget"
+  },
+  {
+    "text": "Remove my address from your records",
+    "intent": "forget"
+  },
+  {
+    "text": "When is my next appointment?",
+    "intent": "recall"
+  },
+  {
+    "text": "What did I tell you about my allergies?",
+    "intent": "recall"
+  },
+  {
+    "text": "Did I book anything with Dr. Rao before?",
+    "intent": "recall"
+  }
+]

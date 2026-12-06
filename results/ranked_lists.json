@@ -1,0 +1,6146 @@
+{
+ "dense|128|Q01": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s128-c00",
+   "score": 0.5377,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s128-c01",
+   "score": 0.4996,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 0.4764,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 0.2738,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-18-s128-c00",
+   "score": 0.2213,
+   "hit": false
+  }
+ ],
+ "dense|128|Q02": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s128-c00",
+   "score": 0.5532,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s128-c01",
+   "score": 0.3821,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-14-s128-c02",
+   "score": 0.3613,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-16-s128-c02",
+   "score": 0.3417,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-20-s128-c01",
+   "score": 0.3285,
+   "hit": false
+  }
+ ],
+ "dense|128|Q03": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s128-c00",
+   "score": 0.43,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s128-c01",
+   "score": 0.4246,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 0.3696,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-18-s128-c00",
+   "score": 0.2833,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-20-s128-c01",
+   "score": 0.2592,
+   "hit": false
+  }
+ ],
+ "dense|128|Q04": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-10-s128-c01",
+   "score": 0.6251,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-10-s128-c00",
+   "score": 0.4625,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-10-s128-c02",
+   "score": 0.3126,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-16-s128-c01",
+   "score": 0.308,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-16-s128-c00",
+   "score": 0.2268,
+   "hit": false
+  }
+ ],
+ "dense|128|Q05": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-16-s128-c02",
+   "score": 0.522,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-10-s128-c00",
+   "score": 0.5055,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s128-c01",
+   "score": 0.4012,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c03",
+   "score": 0.3852,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-11-s128-c02",
+   "score": 0.3792,
+   "hit": false
+  }
+ ],
+ "dense|128|Q06": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 0.5288,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-16-s128-c02",
+   "score": 0.4766,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s128-c02",
+   "score": 0.462,
+   "hit": true
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.4531,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s128-c04",
+   "score": 0.4522,
+   "hit": false
+  }
+ ],
+ "dense|128|Q07": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-16-s128-c01",
+   "score": 0.4043,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-16-s128-c00",
+   "score": 0.4024,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-19-s128-c01",
+   "score": 0.2193,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-19-s128-c00",
+   "score": 0.1762,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 0.1584,
+   "hit": false
+  }
+ ],
+ "dense|128|Q08": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-11-s128-c00",
+   "score": 0.5647,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s128-c03",
+   "score": 0.3964,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-11-s128-c01",
+   "score": 0.386,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 0.3632,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 0.3426,
+   "hit": false
+  }
+ ],
+ "dense|128|Q09": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 0.3817,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 0.3181,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.2895,
+   "hit": true
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c03",
+   "score": 0.2848,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-13-s128-c00",
+   "score": 0.2495,
+   "hit": false
+  }
+ ],
+ "dense|128|Q10": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s128-c02",
+   "score": 0.5481,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-09-s128-c00",
+   "score": 0.4718,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 0.3973,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-16-s128-c00",
+   "score": 0.3478,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-09-s128-c01",
+   "score": 0.3426,
+   "hit": false
+  }
+ ],
+ "dense|128|Q11": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-09-s128-c01",
+   "score": 0.5627,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-09-s128-c00",
+   "score": 0.3975,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-01-s128-c03",
+   "score": 0.3877,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-09-s128-c02",
+   "score": 0.3713,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-13-s128-c00",
+   "score": 0.3639,
+   "hit": false
+  }
+ ],
+ "dense|128|Q12": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-19-s128-c00",
+   "score": 0.5423,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-19-s128-c01",
+   "score": 0.5339,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-16-s128-c00",
+   "score": 0.4887,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 0.4435,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-09-s128-c00",
+   "score": 0.4231,
+   "hit": false
+  }
+ ],
+ "dense|128|Q13": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 0.5094,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s128-c01",
+   "score": 0.4105,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-13-s128-c00",
+   "score": 0.3723,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-10-s128-c00",
+   "score": 0.2061,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 0.1975,
+   "hit": false
+  }
+ ],
+ "dense|128|Q14": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-02-s128-c01",
+   "score": 0.3446,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-02-s128-c03",
+   "score": 0.3393,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-01-s128-c03",
+   "score": 0.3367,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 0.3098,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s128-c02",
+   "score": 0.3017,
+   "hit": false
+  }
+ ],
+ "dense|128|Q15": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s128-c00",
+   "score": 0.6585,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 0.6418,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-12-s128-c01",
+   "score": 0.5062,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.4781,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-12-s128-c00",
+   "score": 0.4745,
+   "hit": false
+  }
+ ],
+ "dense|128|Q16": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-17-s128-c00",
+   "score": 0.2674,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-17-s128-c01",
+   "score": 0.2149,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-18-s128-c01",
+   "score": 0.1567,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-11-s128-c02",
+   "score": 0.1285,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-18-s128-c00",
+   "score": 0.1246,
+   "hit": false
+  }
+ ],
+ "dense|128|Q17": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-17-s128-c01",
+   "score": 0.433,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-17-s128-c00",
+   "score": 0.396,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-14-s128-c00",
+   "score": 0.3012,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-14-s128-c01",
+   "score": 0.2927,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-17-s128-c02",
+   "score": 0.2532,
+   "hit": false
+  }
+ ],
+ "dense|128|Q18": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-18-s128-c01",
+   "score": 0.5728,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-18-s128-c00",
+   "score": 0.4915,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.4839,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-12-s128-c01",
+   "score": 0.481,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 0.424,
+   "hit": false
+  }
+ ],
+ "dense|128|Q19": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-18-s128-c00",
+   "score": 0.1795,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-18-s128-c01",
+   "score": 0.1659,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-17-s128-c02",
+   "score": 0.1611,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-11-s128-c02",
+   "score": 0.1313,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-11-s128-c01",
+   "score": 0.1116,
+   "hit": false
+  }
+ ],
+ "dense|128|Q20": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-17-s128-c01",
+   "score": 0.4111,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-04-s128-c00",
+   "score": 0.4067,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-17-s128-c00",
+   "score": 0.4057,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-17-s128-c02",
+   "score": 0.3847,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.3695,
+   "hit": false
+  }
+ ],
+ "dense|128|Q21": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-14-s128-c02",
+   "score": 0.5498,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-16-s128-c02",
+   "score": 0.3613,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-19-s128-c02",
+   "score": 0.3281,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-14-s128-c01",
+   "score": 0.3271,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 0.2703,
+   "hit": false
+  }
+ ],
+ "dense|128|Q22": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 0.2917,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-06-s128-c00",
+   "score": 0.2674,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-16-s128-c02",
+   "score": 0.2375,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-17-s128-c00",
+   "score": 0.2284,
+   "hit": true
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.2182,
+   "hit": false
+  }
+ ],
+ "dense|128|Q23": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 0.2142,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-20-s128-c00",
+   "score": 0.2099,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-17-s128-c01",
+   "score": 0.1914,
+   "hit": true
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c03",
+   "score": 0.1707,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-04-s128-c00",
+   "score": 0.1681,
+   "hit": false
+  }
+ ],
+ "dense|128|Q24": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-15-s128-c01",
+   "score": 0.3639,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-15-s128-c00",
+   "score": 0.2886,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-14-s128-c02",
+   "score": 0.2256,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-12-s128-c01",
+   "score": 0.223,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-17-s128-c00",
+   "score": 0.2105,
+   "hit": false
+  }
+ ],
+ "dense|128|Q25": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-11-s128-c02",
+   "score": 0.3937,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-11-s128-c00",
+   "score": 0.379,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-11-s128-c01",
+   "score": 0.3343,
+   "hit": true
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c03",
+   "score": 0.2951,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-16-s128-c02",
+   "score": 0.233,
+   "hit": false
+  }
+ ],
+ "dense|128|Q26": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 0.5573,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-09-s128-c02",
+   "score": 0.5273,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-06-s128-c00",
+   "score": 0.4959,
+   "hit": true
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-06-s128-c02",
+   "score": 0.4388,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 0.396,
+   "hit": false
+  }
+ ],
+ "dense|128|Q27": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s128-c00",
+   "score": 0.6124,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-08-s128-c02",
+   "score": 0.5645,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 0.4927,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 0.4904,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 0.4512,
+   "hit": false
+  }
+ ],
+ "dense|128|Q28": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-06-s128-c02",
+   "score": 0.8416,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 0.627,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-06-s128-c00",
+   "score": 0.507,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-04-s128-c02",
+   "score": 0.489,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-09-s128-c02",
+   "score": 0.4704,
+   "hit": false
+  }
+ ],
+ "dense|128|Q29": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s128-c02",
+   "score": 0.5282,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 0.479,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-08-s128-c00",
+   "score": 0.4542,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-04-s128-c00",
+   "score": 0.4071,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-09-s128-c01",
+   "score": 0.4034,
+   "hit": false
+  }
+ ],
+ "dense|128|Q30": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 0.5228,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 0.4775,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-17-s128-c00",
+   "score": 0.4701,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-04-s128-c01",
+   "score": 0.4618,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.4611,
+   "hit": false
+  }
+ ],
+ "dense|128|Q31": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-20-s128-c00",
+   "score": 0.5497,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-01-s128-c03",
+   "score": 0.4024,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-20-s128-c01",
+   "score": 0.3579,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-13-s128-c00",
+   "score": 0.3506,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 0.3241,
+   "hit": false
+  }
+ ],
+ "dense|128|Q32": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-12-s128-c01",
+   "score": 0.6069,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-12-s128-c00",
+   "score": 0.5254,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-12-s128-c02",
+   "score": 0.4249,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 0.3542,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.3336,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q01": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s128-c00",
+   "score": 17.2172,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s128-c01",
+   "score": 14.1728,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 10.2461,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 6.6867,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-15-s128-c01",
+   "score": 1.944,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q02": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s128-c00",
+   "score": 18.3906,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s128-c01",
+   "score": 4.5041,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 3.8435,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 3.356,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-19-s128-c02",
+   "score": 3.0011,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q03": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s128-c01",
+   "score": 14.6251,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 7.9765,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-13-s128-c00",
+   "score": 7.3498,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 6.2071,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 3.7953,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q04": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-10-s128-c01",
+   "score": 14.141,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-16-s128-c00",
+   "score": 8.2328,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-10-s128-c00",
+   "score": 7.6446,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-19-s128-c00",
+   "score": 7.1205,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-19-s128-c01",
+   "score": 6.3637,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q05": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-10-s128-c00",
+   "score": 14.3279,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-10-s128-c01",
+   "score": 11.3218,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-16-s128-c00",
+   "score": 9.2356,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-16-s128-c02",
+   "score": 3.6566,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-19-s128-c00",
+   "score": 2.5624,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q06": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-02-s128-c02",
+   "score": 9.6231,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 3.9712,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s128-c03",
+   "score": 3.1401,
+   "hit": true
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s128-c01",
+   "score": 3.1245,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s128-c04",
+   "score": 2.1611,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q07": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-16-s128-c01",
+   "score": 13.611,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-16-s128-c00",
+   "score": 13.6043,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-19-s128-c02",
+   "score": 3.8857,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-09-s128-c00",
+   "score": 2.3791,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s128-c00",
+   "score": 0.0,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q08": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-11-s128-c00",
+   "score": 14.552,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-02-s128-c05",
+   "score": 3.7673,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-11-s128-c02",
+   "score": 3.1681,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c03",
+   "score": 3.0265,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-12-s128-c01",
+   "score": 2.3866,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q09": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 14.3588,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 12.6005,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-08-s128-c00",
+   "score": 8.9481,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 5.4727,
+   "hit": true
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s128-c03",
+   "score": 3.3107,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q10": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s128-c02",
+   "score": 8.2599,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-19-s128-c02",
+   "score": 8.2105,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 6.9827,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-09-s128-c00",
+   "score": 6.3338,
+   "hit": true
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-19-s128-c00",
+   "score": 2.7247,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q11": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-09-s128-c01",
+   "score": 21.1878,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 3.8458,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 3.3159,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s128-c03",
+   "score": 3.0659,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 3.0659,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q12": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-19-s128-c00",
+   "score": 17.9949,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-19-s128-c01",
+   "score": 15.4602,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-09-s128-c00",
+   "score": 9.1313,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-12-s128-c01",
+   "score": 2.8319,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-11-s128-c00",
+   "score": 2.4963,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q13": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 16.7256,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s128-c01",
+   "score": 11.9162,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 10.3229,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-13-s128-c00",
+   "score": 8.2177,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s128-c00",
+   "score": 0.0,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q14": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-02-s128-c01",
+   "score": 10.2567,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-02-s128-c03",
+   "score": 3.1401,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s128-c02",
+   "score": 2.2377,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s128-c04",
+   "score": 2.1611,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 2.1463,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q15": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 10.8722,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-08-s128-c00",
+   "score": 10.7089,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-12-s128-c00",
+   "score": 10.2968,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 10.2506,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 10.1424,
+   "hit": true
+  }
+ ],
+ "bm25|128|Q16": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 3.5418,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-01-s128-c00",
+   "score": 0.0,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-01-s128-c01",
+   "score": 0.0,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s128-c02",
+   "score": 0.0,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s128-c03",
+   "score": 0.0,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q17": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-19-s128-c02",
+   "score": 5.8816,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-17-s128-c01",
+   "score": 5.4728,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-08-s128-c02",
+   "score": 3.942,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 3.2591,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-17-s128-c00",
+   "score": 3.1858,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q18": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-18-s128-c00",
+   "score": 10.8798,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-18-s128-c01",
+   "score": 10.7979,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s128-c03",
+   "score": 4.6498,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-17-s128-c02",
+   "score": 4.0602,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-14-s128-c02",
+   "score": 3.8523,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q19": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-18-s128-c00",
+   "score": 5.492,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-18-s128-c01",
+   "score": 3.1412,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-12-s128-c00",
+   "score": 2.893,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-16-s128-c00",
+   "score": 2.4517,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s128-c00",
+   "score": 0.0,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q20": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-17-s128-c01",
+   "score": 3.6945,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-14-s128-c01",
+   "score": 2.6807,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-14-s128-c00",
+   "score": 2.513,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-10-s128-c02",
+   "score": 1.6108,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s128-c04",
+   "score": 1.5108,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q21": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 4.7482,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-04-s128-c01",
+   "score": 3.4942,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-19-s128-c00",
+   "score": 3.3671,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s128-c00",
+   "score": 2.763,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-16-s128-c00",
+   "score": 2.6204,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q22": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 3.8569,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-15-s128-c00",
+   "score": 3.4479,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-08-s128-c00",
+   "score": 2.8319,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-11-s128-c01",
+   "score": 2.7355,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s128-c00",
+   "score": 0.0,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q23": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-11-s128-c00",
+   "score": 4.4264,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-16-s128-c01",
+   "score": 2.9357,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-20-s128-c02",
+   "score": 2.922,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-17-s128-c01",
+   "score": 2.3534,
+   "hit": true
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-20-s128-c00",
+   "score": 2.3211,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q24": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-15-s128-c01",
+   "score": 2.9788,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-10-s128-c00",
+   "score": 2.5775,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-19-s128-c01",
+   "score": 2.5289,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s128-c00",
+   "score": 0.0,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s128-c01",
+   "score": 0.0,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q25": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-11-s128-c01",
+   "score": 6.0381,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 3.4942,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-17-s128-c00",
+   "score": 2.6026,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s128-c00",
+   "score": 2.5483,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s128-c01",
+   "score": 0.0,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q26": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 6.8806,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-19-s128-c02",
+   "score": 6.2281,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-17-s128-c02",
+   "score": 5.3712,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-17-s128-c01",
+   "score": 5.3682,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 5.1976,
+   "hit": true
+  }
+ ],
+ "bm25|128|Q27": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s128-c00",
+   "score": 7.859,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 6.1612,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s128-c04",
+   "score": 5.4577,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 4.8297,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 4.4883,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q28": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-06-s128-c02",
+   "score": 10.3884,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 7.8047,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 3.356,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 3.3275,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-08-s128-c02",
+   "score": 3.1641,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q29": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 13.4536,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-04-s128-c00",
+   "score": 8.0499,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 7.7936,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-17-s128-c00",
+   "score": 6.0183,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-06-s128-c00",
+   "score": 5.2139,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q30": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-20-s128-c01",
+   "score": 13.2778,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 8.5035,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s128-c03",
+   "score": 7.0661,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-17-s128-c00",
+   "score": 5.8506,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 4.661,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q31": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-20-s128-c00",
+   "score": 15.2848,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-20-s128-c01",
+   "score": 6.5084,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-01-s128-c03",
+   "score": 3.9822,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s128-c02",
+   "score": 2.6281,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-09-s128-c02",
+   "score": 2.4425,
+   "hit": false
+  }
+ ],
+ "bm25|128|Q32": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-12-s128-c00",
+   "score": 3.4207,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-01-s128-c03",
+   "score": 3.0766,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 3.0557,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 3.0406,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-12-s128-c02",
+   "score": 2.8852,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q01": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s128-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s128-c01",
+   "score": 0.0323,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 0.0317,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 0.0312,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s128-c03",
+   "score": 0.0292,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q02": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s128-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s128-c01",
+   "score": 0.0323,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 0.0304,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-14-s128-c01",
+   "score": 0.0303,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-20-s128-c01",
+   "score": 0.0299,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q03": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s128-c01",
+   "score": 0.0325,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s128-c00",
+   "score": 0.0323,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 0.032,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 0.0299,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s128-c03",
+   "score": 0.0282,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q04": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-10-s128-c01",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-10-s128-c00",
+   "score": 0.032,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-16-s128-c00",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-10-s128-c02",
+   "score": 0.031,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-16-s128-c01",
+   "score": 0.0306,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q05": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-10-s128-c00",
+   "score": 0.0325,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-16-s128-c02",
+   "score": 0.032,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-10-s128-c01",
+   "score": 0.0306,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s128-c01",
+   "score": 0.0292,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-10-s128-c02",
+   "score": 0.029,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q06": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 0.0325,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-02-s128-c02",
+   "score": 0.0323,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s128-c03",
+   "score": 0.031,
+   "hit": true
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s128-c04",
+   "score": 0.0308,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.0303,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q07": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-16-s128-c01",
+   "score": 0.0328,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-16-s128-c00",
+   "score": 0.0323,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-09-s128-c00",
+   "score": 0.0295,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s128-c03",
+   "score": 0.0292,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s128-c02",
+   "score": 0.029,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q08": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-11-s128-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s128-c03",
+   "score": 0.0318,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-11-s128-c02",
+   "score": 0.0306,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 0.0299,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 0.0299,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q09": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.032,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 0.0318,
+   "hit": true
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c03",
+   "score": 0.031,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-08-s128-c00",
+   "score": 0.0308,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q10": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s128-c02",
+   "score": 0.0328,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-09-s128-c00",
+   "score": 0.0318,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 0.0317,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-19-s128-c02",
+   "score": 0.0313,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-19-s128-c00",
+   "score": 0.0299,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q11": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-09-s128-c01",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-01-s128-c03",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 0.0311,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 0.0306,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-13-s128-c01",
+   "score": 0.0294,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q12": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-19-s128-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-19-s128-c01",
+   "score": 0.0323,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-09-s128-c00",
+   "score": 0.0313,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-11-s128-c00",
+   "score": 0.0299,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 0.0271,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q13": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s128-c01",
+   "score": 0.0323,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-13-s128-c00",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 0.0313,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s128-c03",
+   "score": 0.029,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q14": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-02-s128-c01",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-02-s128-c03",
+   "score": 0.0323,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s128-c02",
+   "score": 0.0313,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 0.031,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s128-c04",
+   "score": 0.0303,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q15": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s128-c00",
+   "score": 0.0325,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.032,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 0.0315,
+   "hit": true
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-12-s128-c00",
+   "score": 0.0313,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-12-s128-c01",
+   "score": 0.031,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q16": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-01-s128-c00",
+   "score": 0.0298,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-01-s128-c02",
+   "score": 0.029,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-01-s128-c01",
+   "score": 0.0287,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 0.0272,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-06-s128-c00",
+   "score": 0.0271,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q17": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-17-s128-c01",
+   "score": 0.0325,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-17-s128-c00",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-19-s128-c02",
+   "score": 0.0313,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-17-s128-c02",
+   "score": 0.0305,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-09-s128-c01",
+   "score": 0.029,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q18": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-18-s128-c00",
+   "score": 0.0325,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-18-s128-c01",
+   "score": 0.0325,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-12-s128-c01",
+   "score": 0.0306,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-17-s128-c00",
+   "score": 0.0296,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-17-s128-c02",
+   "score": 0.029,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q19": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-18-s128-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-18-s128-c01",
+   "score": 0.0323,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-16-s128-c00",
+   "score": 0.0301,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s128-c00",
+   "score": 0.0295,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s128-c01",
+   "score": 0.0294,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q20": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-17-s128-c01",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 0.0303,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-14-s128-c00",
+   "score": 0.0298,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s128-c04",
+   "score": 0.0295,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s128-c05",
+   "score": 0.0294,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q21": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-16-s128-c02",
+   "score": 0.0302,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.0299,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 0.0294,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-20-s128-c01",
+   "score": 0.0285,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 0.028,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q22": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.0285,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 0.0284,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-06-s128-c00",
+   "score": 0.0283,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-15-s128-c00",
+   "score": 0.0278,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-13-s128-c02",
+   "score": 0.0274,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q23": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-20-s128-c00",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-17-s128-c01",
+   "score": 0.0315,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-04-s128-c00",
+   "score": 0.0305,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-20-s128-c02",
+   "score": 0.0302,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 0.0291,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q24": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-15-s128-c01",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-01-s128-c01",
+   "score": 0.0299,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-10-s128-c00",
+   "score": 0.0291,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s128-c00",
+   "score": 0.0278,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-04-s128-c02",
+   "score": 0.0277,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q25": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-11-s128-c01",
+   "score": 0.0323,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-17-s128-c00",
+   "score": 0.0304,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s128-c03",
+   "score": 0.0286,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 0.0283,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.0283,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q26": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 0.0318,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 0.0313,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-06-s128-c00",
+   "score": 0.0298,
+   "hit": true
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.029,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-04-s128-c02",
+   "score": 0.0284,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q27": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s128-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.0308,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s128-c00",
+   "score": 0.0308,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-17-s128-c02",
+   "score": 0.0296,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q28": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-06-s128-c02",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-06-s128-c01",
+   "score": 0.0323,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-08-s128-c02",
+   "score": 0.0305,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 0.0304,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-04-s128-c01",
+   "score": 0.0301,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q29": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s128-c01",
+   "score": 0.0325,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-04-s128-c00",
+   "score": 0.0318,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 0.0308,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-17-s128-c00",
+   "score": 0.0303,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-08-s128-c00",
+   "score": 0.03,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q30": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 0.0323,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s128-c00",
+   "score": 0.0318,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-17-s128-c00",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c03",
+   "score": 0.0306,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-04-s128-c01",
+   "score": 0.0299,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q31": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-20-s128-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-01-s128-c03",
+   "score": 0.032,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-20-s128-c01",
+   "score": 0.032,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-13-s128-c01",
+   "score": 0.0299,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s128-c02",
+   "score": 0.029,
+   "hit": false
+  }
+ ],
+ "hybrid|128|Q32": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-12-s128-c00",
+   "score": 0.0325,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-12-s128-c01",
+   "score": 0.0313,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-12-s128-c02",
+   "score": 0.0313,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s128-c01",
+   "score": 0.031,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s128-c02",
+   "score": 0.0303,
+   "hit": false
+  }
+ ],
+ "dense|256|Q01": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 0.5076,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 0.4764,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 0.2182,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-20-s256-c00",
+   "score": 0.2158,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 0.2028,
+   "hit": false
+  }
+ ],
+ "dense|256|Q02": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 0.5002,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-14-s256-c01",
+   "score": 0.3613,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-16-s256-c01",
+   "score": 0.3417,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-20-s256-c00",
+   "score": 0.3109,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-14-s256-c00",
+   "score": 0.3019,
+   "hit": false
+  }
+ ],
+ "dense|256|Q03": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 0.3934,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 0.3696,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-20-s256-c00",
+   "score": 0.2924,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 0.2577,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-18-s256-c00",
+   "score": 0.2541,
+   "hit": false
+  }
+ ],
+ "dense|256|Q04": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-10-s256-c00",
+   "score": 0.5551,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-16-s256-c00",
+   "score": 0.3342,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-10-s256-c01",
+   "score": 0.3126,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 0.2118,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-16-s256-c01",
+   "score": 0.211,
+   "hit": false
+  }
+ ],
+ "dense|256|Q05": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-16-s256-c01",
+   "score": 0.522,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-10-s256-c00",
+   "score": 0.4077,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s256-c01",
+   "score": 0.3989,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-11-s256-c01",
+   "score": 0.3792,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s256-c02",
+   "score": 0.3776,
+   "hit": false
+  }
+ ],
+ "dense|256|Q06": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-02-s256-c00",
+   "score": 0.5077,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-02-s256-c01",
+   "score": 0.4894,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-16-s256-c01",
+   "score": 0.4766,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s256-c02",
+   "score": 0.4583,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-19-s256-c01",
+   "score": 0.4442,
+   "hit": false
+  }
+ ],
+ "dense|256|Q07": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-16-s256-c00",
+   "score": 0.3845,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 0.1759,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-09-s256-c01",
+   "score": 0.1484,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.1396,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.1354,
+   "hit": false
+  }
+ ],
+ "dense|256|Q08": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-11-s256-c00",
+   "score": 0.5351,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.3925,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.3192,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-11-s256-c01",
+   "score": 0.3097,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-10-s256-c01",
+   "score": 0.306,
+   "hit": false
+  }
+ ],
+ "dense|256|Q09": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.3154,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.3078,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 0.2113,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.2074,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.1733,
+   "hit": false
+  }
+ ],
+ "dense|256|Q10": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s256-c01",
+   "score": 0.5481,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-09-s256-c00",
+   "score": 0.4545,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.3254,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-19-s256-c01",
+   "score": 0.3089,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-16-s256-c00",
+   "score": 0.302,
+   "hit": false
+  }
+ ],
+ "dense|256|Q11": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-09-s256-c00",
+   "score": 0.4481,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-09-s256-c01",
+   "score": 0.3713,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.3545,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 0.3323,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 0.3129,
+   "hit": false
+  }
+ ],
+ "dense|256|Q12": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 0.5537,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.4487,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-16-s256-c00",
+   "score": 0.4335,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-08-s256-c01",
+   "score": 0.3981,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-09-s256-c00",
+   "score": 0.3664,
+   "hit": false
+  }
+ ],
+ "dense|256|Q13": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 0.5094,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 0.3672,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-20-s256-c00",
+   "score": 0.1694,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 0.1591,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-10-s256-c01",
+   "score": 0.1459,
+   "hit": false
+  }
+ ],
+ "dense|256|Q14": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-02-s256-c01",
+   "score": 0.3178,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-02-s256-c00",
+   "score": 0.3118,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.2597,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s256-c02",
+   "score": 0.2119,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 0.1918,
+   "hit": false
+  }
+ ],
+ "dense|256|Q15": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.5622,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 0.4836,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.4692,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.3892,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 0.3492,
+   "hit": false
+  }
+ ],
+ "dense|256|Q16": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 0.1768,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-18-s256-c00",
+   "score": 0.1553,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-11-s256-c01",
+   "score": 0.1285,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-14-s256-c01",
+   "score": 0.1229,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-09-s256-c00",
+   "score": 0.0828,
+   "hit": false
+  }
+ ],
+ "dense|256|Q17": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 0.4204,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-14-s256-c00",
+   "score": 0.295,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-17-s256-c01",
+   "score": 0.2532,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-19-s256-c01",
+   "score": 0.2415,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s256-c01",
+   "score": 0.226,
+   "hit": false
+  }
+ ],
+ "dense|256|Q18": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-18-s256-c00",
+   "score": 0.5331,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 0.4567,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.4398,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.4205,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-20-s256-c00",
+   "score": 0.4197,
+   "hit": false
+  }
+ ],
+ "dense|256|Q19": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-18-s256-c00",
+   "score": 0.214,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-17-s256-c01",
+   "score": 0.1611,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-11-s256-c01",
+   "score": 0.1313,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-11-s256-c00",
+   "score": 0.0944,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-20-s256-c00",
+   "score": 0.0863,
+   "hit": false
+  }
+ ],
+ "dense|256|Q20": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 0.4092,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-17-s256-c01",
+   "score": 0.3847,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.3774,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s256-c00",
+   "score": 0.3562,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 0.3482,
+   "hit": false
+  }
+ ],
+ "dense|256|Q21": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-14-s256-c01",
+   "score": 0.5498,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-16-s256-c01",
+   "score": 0.3613,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-19-s256-c01",
+   "score": 0.3281,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-14-s256-c00",
+   "score": 0.3105,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-09-s256-c01",
+   "score": 0.2668,
+   "hit": false
+  }
+ ],
+ "dense|256|Q22": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 0.2453,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-16-s256-c01",
+   "score": 0.2375,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-18-s256-c00",
+   "score": 0.192,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-06-s256-c01",
+   "score": 0.192,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-11-s256-c01",
+   "score": 0.1803,
+   "hit": false
+  }
+ ],
+ "dense|256|Q23": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.2137,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 0.1715,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.1655,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.157,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-20-s256-c01",
+   "score": 0.1486,
+   "hit": false
+  }
+ ],
+ "dense|256|Q24": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-15-s256-c00",
+   "score": 0.3464,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-14-s256-c01",
+   "score": 0.2256,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-04-s256-c01",
+   "score": 0.2088,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 0.198,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s256-c00",
+   "score": 0.1972,
+   "hit": false
+  }
+ ],
+ "dense|256|Q25": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-11-s256-c01",
+   "score": 0.3937,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-11-s256-c00",
+   "score": 0.3917,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-16-s256-c01",
+   "score": 0.233,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.2136,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-10-s256-c01",
+   "score": 0.189,
+   "hit": false
+  }
+ ],
+ "dense|256|Q26": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 0.559,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-09-s256-c01",
+   "score": 0.5273,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.4497,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-06-s256-c01",
+   "score": 0.4388,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 0.3869,
+   "hit": false
+  }
+ ],
+ "dense|256|Q27": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.5741,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-08-s256-c01",
+   "score": 0.5645,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.4994,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 0.4659,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-17-s256-c01",
+   "score": 0.4389,
+   "hit": false
+  }
+ ],
+ "dense|256|Q28": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-06-s256-c01",
+   "score": 0.8416,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 0.6093,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-04-s256-c01",
+   "score": 0.489,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-09-s256-c01",
+   "score": 0.4704,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 0.4461,
+   "hit": false
+  }
+ ],
+ "dense|256|Q29": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s256-c01",
+   "score": 0.5282,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.5105,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-09-s256-c00",
+   "score": 0.4156,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 0.4014,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 0.392,
+   "hit": false
+  }
+ ],
+ "dense|256|Q30": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.548,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.4836,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 0.4663,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-16-s256-c01",
+   "score": 0.4367,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-18-s256-c00",
+   "score": 0.401,
+   "hit": false
+  }
+ ],
+ "dense|256|Q31": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-20-s256-c00",
+   "score": 0.4691,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.3369,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 0.3241,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 0.2944,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-04-s256-c01",
+   "score": 0.2568,
+   "hit": false
+  }
+ ],
+ "dense|256|Q32": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 0.4883,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.2975,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s256-c02",
+   "score": 0.2874,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.2834,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.2804,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q01": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 15.4356,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 10.0882,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 5.4149,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-15-s256-c00",
+   "score": 1.3571,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 1.3186,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q02": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 15.4228,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 3.8901,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 3.5557,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 3.2385,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-19-s256-c01",
+   "score": 2.919,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q03": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 14.0877,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 7.8414,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 4.8731,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s256-c00",
+   "score": 2.8093,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-06-s256-c01",
+   "score": 2.5362,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q04": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-10-s256-c00",
+   "score": 12.7801,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-16-s256-c00",
+   "score": 10.6731,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 8.2349,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-10-s256-c01",
+   "score": 5.188,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-15-s256-c00",
+   "score": 1.9439,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q05": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-10-s256-c00",
+   "score": 15.8543,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-16-s256-c00",
+   "score": 9.5103,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-16-s256-c01",
+   "score": 3.3722,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 2.538,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-10-s256-c01",
+   "score": 2.2021,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q06": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-02-s256-c01",
+   "score": 8.9546,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-02-s256-c00",
+   "score": 4.3006,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s256-c02",
+   "score": 2.4437,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 1.6778,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-06-s256-c01",
+   "score": 1.1777,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q07": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-16-s256-c00",
+   "score": 14.8048,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-19-s256-c01",
+   "score": 3.9678,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-09-s256-c00",
+   "score": 2.1154,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s256-c00",
+   "score": 0.0,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.0,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q08": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-11-s256-c00",
+   "score": 11.8156,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-11-s256-c01",
+   "score": 3.0725,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s256-c02",
+   "score": 2.7352,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 2.2127,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 2.1806,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q09": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 13.3779,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 7.7928,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 5.3646,
+   "hit": true
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 3.6389,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-11-s256-c01",
+   "score": 2.5362,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q10": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s256-c01",
+   "score": 7.4092,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-19-s256-c01",
+   "score": 7.3962,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 5.1277,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-09-s256-c00",
+   "score": 4.7042,
+   "hit": true
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 3.0045,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q11": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-09-s256-c00",
+   "score": 16.2589,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-02-s256-c00",
+   "score": 3.6749,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 3.3004,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 2.8629,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s256-c01",
+   "score": 2.4821,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q12": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 19.0685,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-09-s256-c00",
+   "score": 8.17,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 2.5285,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-11-s256-c00",
+   "score": 2.0237,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s256-c00",
+   "score": 0.0,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q13": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 16.0579,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 11.6528,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 8.2552,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s256-c00",
+   "score": 0.0,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.0,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q14": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-02-s256-c00",
+   "score": 8.8643,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-02-s256-c01",
+   "score": 3.2765,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s256-c02",
+   "score": 2.4437,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 1.6778,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s256-c00",
+   "score": 0.0,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q15": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 11.6895,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 10.3629,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 9.5469,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 9.2226,
+   "hit": true
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-11-s256-c01",
+   "score": 2.5362,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q16": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-02-s256-c00",
+   "score": 2.8053,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-01-s256-c00",
+   "score": 0.0,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.0,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s256-c01",
+   "score": 0.0,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s256-c02",
+   "score": 0.0,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q17": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-19-s256-c01",
+   "score": 5.695,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 4.5824,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-08-s256-c01",
+   "score": 3.3844,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-17-s256-c01",
+   "score": 2.7084,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 2.4427,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q18": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-18-s256-c00",
+   "score": 11.8163,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 5.6277,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-17-s256-c01",
+   "score": 3.4538,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-14-s256-c01",
+   "score": 3.3309,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 3.3176,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q19": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-18-s256-c00",
+   "score": 5.049,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 2.2127,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-16-s256-c00",
+   "score": 1.9124,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s256-c00",
+   "score": 0.0,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.0,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q20": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 3.3304,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-14-s256-c00",
+   "score": 2.2428,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-10-s256-c01",
+   "score": 1.308,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s256-c00",
+   "score": 1.2637,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s256-c02",
+   "score": 1.2511,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q21": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 4.3322,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 2.7402,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 2.6808,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-16-s256-c00",
+   "score": 2.3375,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s256-c00",
+   "score": 2.3077,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q22": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 3.9457,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-15-s256-c00",
+   "score": 2.9576,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 2.0316,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-11-s256-c00",
+   "score": 2.0237,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s256-c00",
+   "score": 0.0,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q23": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-11-s256-c00",
+   "score": 3.4431,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-20-s256-c01",
+   "score": 2.624,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-16-s256-c00",
+   "score": 2.1852,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 1.7088,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 1.7088,
+   "hit": true
+  }
+ ],
+ "bm25|256|Q24": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-15-s256-c00",
+   "score": 2.1758,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-10-s256-c00",
+   "score": 1.8984,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 1.8779,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s256-c00",
+   "score": 0.0,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.0,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q25": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-11-s256-c00",
+   "score": 4.5589,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 2.8053,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 1.8887,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s256-c00",
+   "score": 1.866,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.0,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q26": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-19-s256-c01",
+   "score": 6.0368,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-17-s256-c01",
+   "score": 5.1401,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 5.1331,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 4.8216,
+   "hit": true
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 4.616,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q27": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 5.9736,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 5.6502,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 5.5646,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s256-c02",
+   "score": 5.214,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s256-c00",
+   "score": 4.1444,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q28": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-06-s256-c01",
+   "score": 9.4897,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 6.8301,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 3.3169,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 3.2385,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 2.9355,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q29": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 10.9851,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 6.4105,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 5.8285,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 4.5367,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 4.1648,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q30": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-20-s256-c00",
+   "score": 9.9391,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 9.8369,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 6.3467,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 4.5368,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 4.5219,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q31": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-20-s256-c00",
+   "score": 13.7588,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 3.5561,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-09-s256-c01",
+   "score": 2.3218,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 1.4867,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 1.4052,
+   "hit": false
+  }
+ ],
+ "bm25|256|Q32": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 3.5753,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 2.9301,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 2.7905,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 2.4427,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 2.4157,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q01": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 0.0323,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 0.0317,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 0.0301,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.0293,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q02": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 0.0313,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-14-s256-c00",
+   "score": 0.0305,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-20-s256-c00",
+   "score": 0.0301,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-19-s256-c01",
+   "score": 0.0299,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q03": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 0.0323,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 0.0298,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.0296,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 0.0286,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q04": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-10-s256-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-16-s256-c00",
+   "score": 0.0323,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-10-s256-c01",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-15-s256-c00",
+   "score": 0.0305,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q05": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-10-s256-c00",
+   "score": 0.0325,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-16-s256-c01",
+   "score": 0.0323,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-16-s256-c00",
+   "score": 0.0304,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-10-s256-c01",
+   "score": 0.0301,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s256-c01",
+   "score": 0.03,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q06": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-02-s256-c00",
+   "score": 0.0325,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-02-s256-c01",
+   "score": 0.0325,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s256-c02",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-19-s256-c01",
+   "score": 0.0293,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.0288,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q07": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-16-s256-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-09-s256-c00",
+   "score": 0.0304,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.0303,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s256-c01",
+   "score": 0.0301,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.0297,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q08": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-11-s256-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-11-s256-c01",
+   "score": 0.0318,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.0313,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.0311,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 0.0299,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q09": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.0325,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.0323,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 0.031,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-16-s256-c01",
+   "score": 0.0301,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q10": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s256-c01",
+   "score": 0.0328,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-09-s256-c00",
+   "score": 0.0318,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-19-s256-c01",
+   "score": 0.0318,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.0317,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 0.0299,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q11": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-09-s256-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s256-c00",
+   "score": 0.0313,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 0.0313,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 0.0303,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q12": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-09-s256-c00",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-11-s256-c00",
+   "score": 0.0308,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.0293,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.0289,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q13": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 0.0323,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.0299,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s256-c01",
+   "score": 0.0299,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 0.0298,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q14": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-02-s256-c00",
+   "score": 0.0325,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-02-s256-c01",
+   "score": 0.0325,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s256-c02",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.031,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-01-s256-c00",
+   "score": 0.0301,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q15": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 0.0325,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.032,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.0318,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.0317,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-11-s256-c00",
+   "score": 0.0294,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q16": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-01-s256-c00",
+   "score": 0.0308,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.0302,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-04-s256-c01",
+   "score": 0.0294,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.029,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-09-s256-c00",
+   "score": 0.0289,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q17": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 0.0325,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-19-s256-c01",
+   "score": 0.032,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-17-s256-c01",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s256-c01",
+   "score": 0.0297,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-09-s256-c00",
+   "score": 0.0294,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q18": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-18-s256-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 0.0311,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.031,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-17-s256-c01",
+   "score": 0.0302,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 0.03,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q19": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-18-s256-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-01-s256-c00",
+   "score": 0.0306,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-16-s256-c00",
+   "score": 0.03,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s256-c01",
+   "score": 0.0294,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s256-c02",
+   "score": 0.029,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q20": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-02-s256-c00",
+   "score": 0.0312,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-17-s256-c01",
+   "score": 0.0308,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-02-s256-c02",
+   "score": 0.0301,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.0301,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q21": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.0307,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-16-s256-c01",
+   "score": 0.0306,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 0.0302,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-20-s256-c00",
+   "score": 0.0299,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-18-s256-c00",
+   "score": 0.0292,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q22": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 0.0299,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.0292,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-06-s256-c01",
+   "score": 0.029,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-13-s256-c01",
+   "score": 0.0289,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-04-s256-c01",
+   "score": 0.0289,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q23": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 0.0315,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-20-s256-c01",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.0312,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.0301,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-20-s256-c00",
+   "score": 0.0301,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q24": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-15-s256-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-10-s256-c00",
+   "score": 0.0313,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-01-s256-c00",
+   "score": 0.031,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-04-s256-c01",
+   "score": 0.0298,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 0.0286,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q25": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-11-s256-c00",
+   "score": 0.0325,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 0.0302,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.0299,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-11-s256-c01",
+   "score": 0.0289,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.0284,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q26": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 0.032,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.031,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.0304,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-18-s256-c00",
+   "score": 0.0292,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-08-s256-c01",
+   "score": 0.029,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q27": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.0325,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.0323,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-02-s256-c00",
+   "score": 0.0305,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-17-s256-c01",
+   "score": 0.0305,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 0.0301,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q28": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-06-s256-c01",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-06-s256-c00",
+   "score": 0.0323,
+   "hit": true
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 0.0308,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-04-s256-c01",
+   "score": 0.0306,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.0303,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q29": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.0325,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 0.0318,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-17-s256-c00",
+   "score": 0.0308,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.0306,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-19-s256-c00",
+   "score": 0.0292,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q30": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.0323,
+   "hit": false
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.0323,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-20-s256-c00",
+   "score": 0.0315,
+   "hit": true
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-18-s256-c00",
+   "score": 0.0303,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q31": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-20-s256-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-01-s256-c01",
+   "score": 0.0323,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-13-s256-c00",
+   "score": 0.031,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-04-s256-c00",
+   "score": 0.0306,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-09-s256-c01",
+   "score": 0.0302,
+   "hit": false
+  }
+ ],
+ "hybrid|256|Q32": [
+  {
+   "rank": 1,
+   "chunk_id": "KB-12-s256-c00",
+   "score": 0.0328,
+   "hit": true
+  },
+  {
+   "rank": 2,
+   "chunk_id": "KB-03-s256-c00",
+   "score": 0.0323,
+   "hit": false
+  },
+  {
+   "rank": 3,
+   "chunk_id": "KB-03-s256-c01",
+   "score": 0.0315,
+   "hit": false
+  },
+  {
+   "rank": 4,
+   "chunk_id": "KB-08-s256-c00",
+   "score": 0.031,
+   "hit": false
+  },
+  {
+   "rank": 5,
+   "chunk_id": "KB-02-s256-c02",
+   "score": 0.0304,
+   "hit": false
+  }
+ ]
+}

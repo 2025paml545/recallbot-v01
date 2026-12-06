@@ -1,0 +1,654 @@
+{
+  "domain": "Clinic appointment desk (Lotus Health Clinic)",
+  "variant": "V01",
+  "users": {
+    "U1": "Priya Sharma",
+    "U2": "Arjun Nair"
+  },
+  "sessions": {
+    "A": {
+      "date": "2026-11-23",
+      "weekday": "Monday",
+      "start": "10:00",
+      "turns": "1-25"
+    },
+    "B": {
+      "date": "2026-11-25",
+      "weekday": "Wednesday",
+      "start": "11:00",
+      "turns": "26-46"
+    }
+  },
+  "intents": [
+    "chitchat",
+    "share_info",
+    "kb_question",
+    "book_appointment",
+    "check_slots",
+    "confirm",
+    "complaint",
+    "forget",
+    "recall"
+  ],
+  "turns": [
+    {
+      "turn": 1,
+      "session": "A",
+      "user": "U1",
+      "intent": "share_info",
+      "text": "Hi, I'm Priya Sharma and my patient ID is LHC-P204871.",
+      "tags": [
+        "fact"
+      ],
+      "facts": [
+        {
+          "key": "name",
+          "value": "Priya Sharma",
+          "op": "add"
+        },
+        {
+          "key": "patient_id",
+          "value": "LHC-P204871",
+          "op": "add"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "session": "A",
+      "user": "U1",
+      "intent": "share_info",
+      "text": "I've had pain in my left knee since I started running last month.",
+      "tags": [
+        "fact"
+      ],
+      "facts": [
+        {
+          "key": "health_concern",
+          "value": "left knee pain from running",
+          "op": "add"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "session": "A",
+      "user": "U1",
+      "intent": "kb_question",
+      "text": "Which doctor at your clinic treats knee pain, and on which days?",
+      "tags": [
+        "kb_question"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 4,
+      "session": "A",
+      "user": "U1",
+      "intent": "share_info",
+      "text": "I work on weekdays, so I prefer Saturday appointments.",
+      "tags": [
+        "fact"
+      ],
+      "facts": [
+        {
+          "key": "preferred_day",
+          "value": "Saturday",
+          "op": "add"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "session": "A",
+      "user": "U1",
+      "intent": "chitchat",
+      "text": "ok",
+      "tags": [
+        "low_importance"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 6,
+      "session": "A",
+      "user": "U1",
+      "intent": "share_info",
+      "text": "Also, please note that I am allergic to penicillin.",
+      "tags": [
+        "fact"
+      ],
+      "facts": [
+        {
+          "key": "allergy",
+          "value": "penicillin",
+          "op": "add"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "session": "A",
+      "user": "U1",
+      "intent": "kb_question",
+      "text": "How much does the test cost?",
+      "tags": [
+        "kb_question",
+        "clarification"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 8,
+      "session": "A",
+      "user": "U1",
+      "intent": "kb_question",
+      "text": "The thyroid one.",
+      "tags": [
+        "kb_question",
+        "state_followup"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 9,
+      "session": "A",
+      "user": "U1",
+      "intent": "share_info",
+      "text": "My health insurance is with SafeLife Insurance.",
+      "tags": [
+        "fact"
+      ],
+      "facts": [
+        {
+          "key": "insurer",
+          "value": "SafeLife Insurance",
+          "op": "add"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "session": "A",
+      "user": "U1",
+      "intent": "kb_question",
+      "text": "Will my consultation be cashless with them?",
+      "tags": [
+        "kb_question",
+        "state_followup"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 11,
+      "session": "A",
+      "user": "U1",
+      "intent": "share_info",
+      "text": "I have the CARE-SILVER membership.",
+      "tags": [
+        "fact"
+      ],
+      "facts": [
+        {
+          "key": "membership",
+          "value": "CARE-SILVER",
+          "op": "add"
+        }
+      ]
+    },
+    {
+      "turn": 12,
+      "session": "A",
+      "user": "U1",
+      "intent": "share_info",
+      "text": "I live in Kondapur.",
+      "tags": [
+        "fact"
+      ],
+      "facts": [
+        {
+          "key": "home_area",
+          "value": "Kondapur",
+          "op": "add"
+        }
+      ]
+    },
+    {
+      "turn": 13,
+      "session": "A",
+      "user": "U1",
+      "intent": "kb_question",
+      "text": "Can you do home sample collection there?",
+      "tags": [
+        "kb_question"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 14,
+      "session": "A",
+      "user": "U1",
+      "intent": "share_info",
+      "text": "Please send my SMS reminders in Hindi.",
+      "tags": [
+        "fact"
+      ],
+      "facts": [
+        {
+          "key": "sms_language",
+          "value": "Hindi",
+          "op": "add"
+        }
+      ]
+    },
+    {
+      "turn": 15,
+      "session": "A",
+      "user": "U1",
+      "intent": "chitchat",
+      "text": "Thanks, that's helpful!",
+      "tags": [
+        "low_importance"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 16,
+      "session": "A",
+      "user": "U1",
+      "intent": "book_appointment",
+      "text": "I want to book an appointment with Dr. Kulkarni for my knee.",
+      "tags": [
+        "slot_filling"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 17,
+      "session": "A",
+      "user": "U1",
+      "intent": "check_slots",
+      "text": "It's a new problem. What slots does he have on Thursday?",
+      "tags": [
+        "slot_filling"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 18,
+      "session": "A",
+      "user": "U1",
+      "intent": "check_slots",
+      "text": "And for Saturday?",
+      "tags": [
+        "slot_filling",
+        "state_followup"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 19,
+      "session": "A",
+      "user": "U1",
+      "intent": "book_appointment",
+      "text": "Book the 10:00 slot on Saturday.",
+      "tags": [
+        "slot_filling"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 20,
+      "session": "A",
+      "user": "U1",
+      "intent": "confirm",
+      "text": "Yes, please confirm it.",
+      "tags": [
+        "slot_filling",
+        "confirm",
+        "episode"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 21,
+      "session": "A",
+      "user": "U1",
+      "intent": "share_info",
+      "text": "Actually, I upgraded my membership to CARE-GOLD yesterday.",
+      "tags": [
+        "fact",
+        "update"
+      ],
+      "facts": [
+        {
+          "key": "membership",
+          "value": "CARE-GOLD",
+          "op": "update"
+        }
+      ]
+    },
+    {
+      "turn": 22,
+      "session": "A",
+      "user": "U1",
+      "intent": "complaint",
+      "text": "By the way, when I paid on the portal earlier it showed ERR-305, but the money was still deducted. I'm not happy about this.",
+      "tags": [
+        "episode",
+        "kb_question"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 23,
+      "session": "A",
+      "user": "U1",
+      "intent": "chitchat",
+      "text": "haha ok, good to know",
+      "tags": [
+        "low_importance"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 24,
+      "session": "A",
+      "user": "U1",
+      "intent": "share_info",
+      "text": "I've decided that my father Ramesh, who is 64, should do the PKG-SENIOR check next month.",
+      "tags": [
+        "fact",
+        "episode"
+      ],
+      "facts": [
+        {
+          "key": "father",
+          "value": "Ramesh, age 64",
+          "op": "add"
+        }
+      ]
+    },
+    {
+      "turn": 25,
+      "session": "A",
+      "user": "U1",
+      "intent": "chitchat",
+      "text": "That's all for today, bye.",
+      "tags": [
+        "low_importance"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 26,
+      "session": "B",
+      "user": "U1",
+      "intent": "chitchat",
+      "text": "Good morning!",
+      "tags": [
+        "low_importance"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 27,
+      "session": "B",
+      "user": "U1",
+      "intent": "recall",
+      "text": "Can you remind me which appointment I booked last time?",
+      "tags": [
+        "episodic_recall"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 28,
+      "session": "B",
+      "user": "U1",
+      "intent": "share_info",
+      "text": "Please send my reminders in English from now on, not Hindi.",
+      "tags": [
+        "fact",
+        "update"
+      ],
+      "facts": [
+        {
+          "key": "sms_language",
+          "value": "English",
+          "op": "update"
+        }
+      ]
+    },
+    {
+      "turn": 29,
+      "session": "B",
+      "user": "U1",
+      "intent": "kb_question",
+      "text": "What happens if I cancel less than 24 hours before the appointment?",
+      "tags": [
+        "kb_question"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 30,
+      "session": "B",
+      "user": "U1",
+      "intent": "kb_question",
+      "text": "And if I just don't show up?",
+      "tags": [
+        "kb_question",
+        "state_followup"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 31,
+      "session": "B",
+      "user": "U1",
+      "intent": "kb_question",
+      "text": "With my membership, how much will the orthopedic consultation cost me?",
+      "tags": [
+        "kb_question"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 32,
+      "session": "B",
+      "user": "U1",
+      "intent": "recall",
+      "text": "Did you note my ERR-305 payment problem last time?",
+      "tags": [
+        "episodic_recall"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 33,
+      "session": "B",
+      "user": "U1",
+      "intent": "forget",
+      "text": "Please forget where I live, I don't want that stored.",
+      "tags": [
+        "forget"
+      ],
+      "facts": [
+        {
+          "key": "home_area",
+          "value": null,
+          "op": "forget"
+        }
+      ]
+    },
+    {
+      "turn": 34,
+      "session": "B",
+      "user": "U1",
+      "intent": "kb_question",
+      "text": "What does PKG-SENIOR include?",
+      "tags": [
+        "kb_question"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 35,
+      "session": "B",
+      "user": "U1",
+      "intent": "kb_question",
+      "text": "Is that package suitable for my father?",
+      "tags": [
+        "kb_question",
+        "state_followup"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 36,
+      "session": "B",
+      "user": "U1",
+      "intent": "kb_question",
+      "text": "Which doctor will he see in that package?",
+      "tags": [
+        "kb_question",
+        "state_followup"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 37,
+      "session": "B",
+      "user": "U1",
+      "intent": "recall",
+      "text": "If the knee doctor prescribes antibiotics, is there anything he should know about me?",
+      "tags": [
+        "semantic_recall"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 38,
+      "session": "B",
+      "user": "U1",
+      "intent": "chitchat",
+      "text": "ok thanks",
+      "tags": [
+        "low_importance"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 39,
+      "session": "B",
+      "user": "U1",
+      "intent": "recall",
+      "text": "What time is my appointment on Saturday?",
+      "tags": [
+        "episodic_recall"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 40,
+      "session": "B",
+      "user": "U1",
+      "intent": "chitchat",
+      "text": "Great, see you then. Bye!",
+      "tags": [
+        "low_importance"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 41,
+      "session": "B",
+      "user": "U2",
+      "intent": "share_info",
+      "text": "Hi, I'm Arjun Nair, patient ID LHC-P309112.",
+      "tags": [
+        "fact"
+      ],
+      "facts": [
+        {
+          "key": "name",
+          "value": "Arjun Nair",
+          "op": "add"
+        },
+        {
+          "key": "patient_id",
+          "value": "LHC-P309112",
+          "op": "add"
+        }
+      ]
+    },
+    {
+      "turn": 42,
+      "session": "B",
+      "user": "U2",
+      "intent": "share_info",
+      "text": "I can only come in the evenings after 5 PM.",
+      "tags": [
+        "fact"
+      ],
+      "facts": [
+        {
+          "key": "preferred_time",
+          "value": "evenings after 5 PM",
+          "op": "add"
+        }
+      ]
+    },
+    {
+      "turn": 43,
+      "session": "B",
+      "user": "U2",
+      "intent": "share_info",
+      "text": "I have mild asthma.",
+      "tags": [
+        "fact"
+      ],
+      "facts": [
+        {
+          "key": "health_condition",
+          "value": "mild asthma",
+          "op": "add"
+        }
+      ]
+    },
+    {
+      "turn": 44,
+      "session": "B",
+      "user": "U2",
+      "intent": "kb_question",
+      "text": "Should I get the flu vaccine this year?",
+      "tags": [
+        "kb_question"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 45,
+      "session": "B",
+      "user": "U2",
+      "intent": "chitchat",
+      "text": "thanks",
+      "tags": [
+        "low_importance"
+      ],
+      "facts": []
+    },
+    {
+      "turn": 46,
+      "session": "B",
+      "user": "U2",
+      "intent": "chitchat",
+      "text": "bye",
+      "tags": [
+        "low_importance"
+      ],
+      "facts": []
+    }
+  ]
+}

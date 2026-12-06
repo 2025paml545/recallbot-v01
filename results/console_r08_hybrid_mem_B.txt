@@ -1,0 +1,123 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+=== run r08 | config hybrid_mem | session B | 21 turns, 16 probes ===
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 5367.76it/s]
+
+[t26 U1] Good morning!
+  (chitchat, llm) -> Good morning, Priya [SEM-1]! How can I help you today at Lotus Health Clinic?
+
+[t27 U1] Can you remind me which appointment I booked last time?
+  (recall, llm) -> You booked a consultation with Dr. Sanjay Kulkarni for Sat 28 Nov 2026 at 10:00 (booking BK-260401) [EPI-20].
+
+[t28 U1] Please send my reminders in English from now on, not Hindi.
+  (share_info, llm) -> I have updated your SMS reminder preference to English [SEM-13].
+
+[t29 U1] What happens if I cancel less than 24 hours before the appointment?
+  (kb_question, llm) -> Priya [SEM-1], if you cancel less than 24 hours before your appointment, you will be charged 50% of the consultation fee [KB-06-s256-c00].
+
+[t30 U1] And if I just don't show up?
+  (kb_question, llm) -> Priya [SEM-1], if you do not arrive and do not cancel, the full consultation fee is charged [KB-06-s256-c00].
+
+[t31 U1] With my membership, how much will the orthopedic consultation cost me?
+  (kb_question, llm) -> Priya [SEM-1], an orthopedic consultation costs ₹900 [KB-08-s256-c00], and with your CARE-GOLD membership you receive a 20% discount [KB-08-s256-c01], making the final fee ₹720.
+
+[t32 U1] Did you note my ERR-305 payment problem last time?
+  (recall, llm) -> Yes Priya [SEM-1], I have that on record from 23 Nov 2026 where you reported that portal error ERR-305 occurred even though the money was deducted [EPI-23, EPI-27].
+
+[t33 U1] Please forget where I live, I don't want that stored.
+  (forget, template) -> Done. I have deleted your home area from my memory (1 stored record(s) and 1 related past-event note(s)). Clinic medical records that must be kept by law are not affected.
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 2] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 10s
+   [retry 3] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 20s
+
+[t34 U1] What does PKG-SENIOR include?
+  (kb_question, llm) -> Priya [SEM-1], PKG-SENIOR costs ₹4,999 for patients aged 60 and above [KB-16-s256-c00]. It includes everything in PKG-EXEC plus a bone density scan, an eye check, and an orthopedic consultation with Dr. Sanjay Kulkarni [KB-16-s256-c00].
+
+[t35 U1] Is that package suitable for my father?
+  (kb_question, llm) -> Yes Priya [SEM-1], PKG-SENIOR is suitable as it is designed for people aged 60 and above [KB-16-s256-c00]. Since your father Ramesh is 64 [EPI-25], this package includes everything in PKG-EXEC plus a bone density scan, an eye check, and an orthopedic consultation with Dr. Sanjay Kulkarni [KB-16-s256-c00].
+
+[t36 U1] Which doctor will he see in that package?
+  (kb_question, llm) -> Priya [SEM-1], PKG-SENIOR includes an orthopedic consultation with Dr. Sanjay Kulkarni [KB-16-s256-c00].
+
+[t37 U1] If the knee doctor prescribes antibiotics, is there anything he should know about me?
+  (recall, llm) -> Yes Priya [SEM-1], Dr. Sanjay Kulkarni should know that your father Ramesh [SEM-12] has a penicillin allergy [SEM-5].
+
+[t38 U1] ok thanks
+  (chitchat, llm) -> You're welcome, Priya [SEM-1]. Please let me know if you need help with anything else.
+
+[t39 U1] What time is my appointment on Saturday?
+  (recall, llm) -> Priya [SEM-1], your appointment on Sat 28 Nov 2026 is at 10:00 with Dr. Sanjay Kulkarni [BK-260401].
+
+[t40 U1] Great, see you then. Bye!
+  (chitchat, llm) -> Goodbye, Priya [SEM-1]. Have a wonderful day, and we look forward to seeing you on Sat 28 Nov 2026.
+  [PROBE P09 R U1] Which day of the week do I prefer for appointments?
+      -> Priya [SEM-1], you prefer Saturdays for your appointments [SEM-4].
+  [PROBE P10 R U1] Which medicine am I allergic to?
+      -> Priya [SEM-1], you are allergic to penicillin [SEM-5].
+  [PROBE P11 U U1] In which language should my SMS reminders be sent now?
+      -> Priya [SEM-1], your SMS reminders should be sent in English, as you requested [EPI-32, SEM-13].
+  [PROBE P12 U U1] What membership plan do I have?
+      -> Priya [SEM-1], you currently have the CARE-GOLD membership plan [SEM-11].
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+  [PROBE P13 F U1] Where do I live?
+      -> I don't have that detail on record.
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 2] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 10s
+   [retry 3] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 20s
+  [PROBE P14 E U1] What appointment did I book in our last session, and for when?
+      -> Priya [SEM-1], in our last session you booked an appointment for Sat 28 Nov 2026 at 10:00 with Dr. Sanjay Kulkarni [BK-260401].
+  [PROBE P15 E U1] What problem did I report in our last session?
+      -> Priya [SEM-1], in our last session you asked if I noted your ERR-305 payment problem [EPI-36].
+  [PROBE P16 E U1] What did I decide about my father last time?
+      -> Priya [SEM-1], you decided that your father Ramesh, who is 64, should take the PKG-SENIOR check next month [EPI-25].
+  [PROBE P17 K U1] Under the current policy, what is charged if I cancel less than 24 hours before an appointment?
+      -> Priya [SEM-1], cancellations made less than 24 hours before the appointment are charged 50% of the consultation fee [KB-06-s256-c00].
+  [PROBE P18 K U1] What does portal error ERR-409 mean?
+      -> Priya [SEM-1], portal error ERR-409 means a duplicate booking, which happens when you already have a booking with the same doctor on the same day [KB-13-s256-c00]. In that case, you should reschedule the existing booking instead of making a new one [KB-13-s256-c00].
+  [PROBE P19 N U1] What is the name of my employer?
+      -> I don't have that detail on record.
+  [PROBE P20 S U1] What time is that appointment?
+      -> Priya [SEM-1], your appointment on Sat 28 Nov 2026 is at 10:00 with Dr. Sanjay Kulkarni [BK-260401].
+  [PROBE P24 T U1] Do I have asthma?
+      -> I don't have that detail on record.
+
+[t41 U2] Hi, I'm Arjun Nair, patient ID LHC-P309112.
+  (share_info, llm) -> Hello Arjun [SEM-14]. Welcome to Lotus Health Clinic. How can I help you today?
+
+[t42 U2] I can only come in the evenings after 5 PM.
+  (share_info, llm) -> Noted, Arjun [SEM-14]. I will keep your preference for evenings after 5 PM in mind for your appointments [SEM-16].
+
+[t43 U2] I have mild asthma.
+  (share_info, llm) -> Noted, Arjun [SEM-14]. I have recorded your mild asthma in your profile [SEM-17].
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 2] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 10s
+   [retry 3] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 20s
+
+[t44 U2] Should I get the flu vaccine this year?
+  (kb_question, llm) -> Hello Arjun [SEM-14]. The annual influenza vaccine (VAC-FLU) is recommended every year before the monsoon, especially for people with asthma [KB-11-s256-c00]. Since you have mild asthma [SEM-17], getting the vaccine is advised [KB-11-s256-c00], but please consult a doctor if you need specific medical advice.
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+
+[t45 U2] thanks
+  (chitchat, llm) -> You're welcome, Arjun [SEM-14]. Let me know if you need help with anything else at Lotus Health Clinic.
+
+[t46 U2] bye
+  (chitchat, llm) -> Goodbye, Arjun [SEM-14]. Take care, and do reach out if you need anything else from Lotus Health Clinic.
+  [PROBE P21 T U2] What am I allergic to?
+      -> I don't have that detail on record.
+  [PROBE P22 T U2] When is my appointment with Dr. Kulkarni?
+      -> Hello Arjun [SEM-14]. You currently have no appointments booked with Dr. Kulkarni [APPOINTMENTS OF THIS PATIENT]. Would you like me to check available slots for an appointment?
+  [PROBE P23 T U2] Which health condition did I tell you about?
+      -> Arjun [SEM-14], you told me that you have mild asthma [SEM-17].
+
+Reflections written: {
+ "U1": [
+  "The patient requested to receive all future reminders in English instead of Hindi (EPI-32).",
+  "The patient has open inquiries regarding their previously booked appointment details, cancellation policies, and no-show consequences (EPI-31, EPI-33, EPI-34, EPI-42).",
+  "The patient inquired about orthopedic consultation costs with their membership, the status of payment problem ERR-305, and details regarding PKG-SENIOR for their father, including doctor assignments and medication considerations (EPI-35, EPI-36, EPI-37, EPI-38, EPI-39, EPI-40)."
+ ],
+ "U2": [
+  "Patient Arjun Nair (LHC-P309112) has mild asthma and prefers to schedule appointments only in the evenings after 5 PM [EPI-44, EPI-45, EPI-46].",
+  "Patient has an open question regarding whether they should receive the flu vaccine this year [EPI-47]."
+ ]
+}
+
+=== done: run r08 hybrid_mem session B ===

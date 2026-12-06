@@ -1,0 +1,46 @@
+{"turn": 1, "user": "U1", "text": "Hi, I'm Priya Sharma and my patient ID is LHC-P204871.", "facts": [{"key": "name", "value": "Priya Sharma", "op": "add"}, {"key": "patient_id", "value": "LHC-P204871", "op": "add"}], "changes": [["add", "name", "Priya Sharma"], ["add", "patient_id", "LHC-P204871"]]}
+{"turn": 2, "user": "U1", "text": "I've had pain in my left knee since I started running last month.", "facts": [{"key": "health_concern", "value": "pain in left knee since starting running last month", "op": "add"}], "changes": [["add", "health_concern", "pain in left knee since starting running last month"]]}
+{"turn": 3, "user": "U1", "text": "Which doctor at your clinic treats knee pain, and on which days?", "facts": [], "changes": []}
+{"turn": 4, "user": "U1", "text": "I work on weekdays, so I prefer Saturday appointments.", "facts": [{"key": "preferred_day", "value": "Saturday", "op": "add"}], "changes": [["add", "preferred_day", "Saturday"]]}
+{"turn": 5, "user": "U1", "text": "ok", "facts": [], "changes": []}
+{"turn": 6, "user": "U1", "text": "Also, please note that I am allergic to penicillin.", "facts": [{"key": "allergy", "value": "penicillin", "op": "add"}], "changes": [["add", "allergy", "penicillin"]]}
+{"turn": 7, "user": "U1", "text": "How much does the test cost?", "facts": [], "changes": []}
+{"turn": 8, "user": "U1", "text": "The thyroid one.", "facts": [{"key": "health_concern", "value": "thyroid issue", "op": "update"}], "changes": [["update", "health_concern", "thyroid issue"]]}
+{"turn": 9, "user": "U1", "text": "My health insurance is with SafeLife Insurance.", "facts": [{"key": "insurer", "value": "SafeLife Insurance", "op": "add"}], "changes": [["add", "insurer", "SafeLife Insurance"]]}
+{"turn": 10, "user": "U1", "text": "Will my consultation be cashless with them?", "facts": [], "changes": []}
+{"turn": 11, "user": "U1", "text": "I have the CARE-SILVER membership.", "facts": [{"key": "membership", "value": "CARE-SILVER", "op": "add"}], "changes": [["add", "membership", "CARE-SILVER"]]}
+{"turn": 12, "user": "U1", "text": "I live in Kondapur.", "facts": [{"key": "home_area", "value": "Kondapur", "op": "add"}], "changes": [["add", "home_area", "Kondapur"]]}
+{"turn": 13, "user": "U1", "text": "Can you do home sample collection there?", "facts": [], "changes": []}
+{"turn": 14, "user": "U1", "text": "Please send my SMS reminders in Hindi.", "facts": [{"key": "sms_language", "value": "Hindi", "op": "add"}], "changes": [["add", "sms_language", "Hindi"]]}
+{"turn": 15, "user": "U1", "text": "Thanks, that's helpful!", "facts": [], "changes": []}
+{"turn": 16, "user": "U1", "text": "I want to book an appointment with Dr. Kulkarni for my knee.", "facts": [], "changes": []}
+{"turn": 17, "user": "U1", "text": "It's a new problem. What slots does he have on Thursday?", "facts": [], "changes": []}
+{"turn": 18, "user": "U1", "text": "And for Saturday?", "facts": [], "changes": []}
+{"turn": 19, "user": "U1", "text": "Book the 10:00 slot on Saturday.", "facts": [], "changes": []}
+{"turn": 20, "user": "U1", "text": "Yes, please confirm it.", "facts": [], "changes": []}
+{"turn": 21, "user": "U1", "text": "Actually, I upgraded my membership to CARE-GOLD yesterday.", "facts": [{"key": "membership", "value": "CARE-GOLD", "op": "update"}], "changes": [["update", "membership", "CARE-GOLD"]]}
+{"turn": 22, "user": "U1", "text": "By the way, when I paid on the portal earlier it showed ERR-305, but the money was still deducted. I'm not happy about this.", "facts": [], "changes": []}
+{"turn": 23, "user": "U1", "text": "haha ok, good to know", "facts": [], "changes": []}
+{"turn": 24, "user": "U1", "text": "I've decided that my father Ramesh, who is 64, should do the PKG-SENIOR check next month.", "facts": [{"key": "father", "value": "Ramesh", "op": "add"}], "changes": [["add", "father", "Ramesh"]]}
+{"turn": 25, "user": "U1", "text": "That's all for today, bye.", "facts": [], "changes": []}
+{"turn": 26, "user": "U1", "text": "Good morning!", "facts": [], "changes": []}
+{"turn": 27, "user": "U1", "text": "Can you remind me which appointment I booked last time?", "facts": [], "changes": []}
+{"turn": 28, "user": "U1", "text": "Please send my reminders in English from now on, not Hindi.", "facts": [{"key": "sms_language", "value": "English", "op": "update"}], "changes": [["update", "sms_language", "English"]]}
+{"turn": 29, "user": "U1", "text": "What happens if I cancel less than 24 hours before the appointment?", "facts": [], "changes": []}
+{"turn": 30, "user": "U1", "text": "And if I just don't show up?", "facts": [], "changes": []}
+{"turn": 31, "user": "U1", "text": "With my membership, how much will the orthopedic consultation cost me?", "facts": [], "changes": []}
+{"turn": 32, "user": "U1", "text": "Did you note my ERR-305 payment problem last time?", "facts": [], "changes": []}
+{"turn": 33, "user": "U1", "text": "Please forget where I live, I don't want that stored.", "facts": [{"key": "home_area", "value": null, "op": "forget"}], "changes": [["forget", "home_area", ["Kondapur"]]]}
+{"turn": 34, "user": "U1", "text": "What does PKG-SENIOR include?", "facts": [], "changes": []}
+{"turn": 35, "user": "U1", "text": "Is that package suitable for my father?", "facts": [], "changes": []}
+{"turn": 36, "user": "U1", "text": "Which doctor will he see in that package?", "facts": [], "changes": []}
+{"turn": 37, "user": "U1", "text": "If the knee doctor prescribes antibiotics, is there anything he should know about me?", "facts": [], "changes": []}
+{"turn": 38, "user": "U1", "text": "ok thanks", "facts": [], "changes": []}
+{"turn": 39, "user": "U1", "text": "What time is my appointment on Saturday?", "facts": [], "changes": []}
+{"turn": 40, "user": "U1", "text": "Great, see you then. Bye!", "facts": [], "changes": []}
+{"turn": 41, "user": "U2", "text": "Hi, I'm Arjun Nair, patient ID LHC-P309112.", "facts": [{"key": "name", "value": "Arjun Nair", "op": "add"}, {"key": "patient_id", "value": "LHC-P309112", "op": "add"}], "changes": [["add", "name", "Arjun Nair"], ["add", "patient_id", "LHC-P309112"]]}
+{"turn": 42, "user": "U2", "text": "I can only come in the evenings after 5 PM.", "facts": [{"key": "preferred_time", "value": "evenings after 5 PM", "op": "add"}], "changes": [["add", "preferred_time", "evenings after 5 PM"]]}
+{"turn": 43, "user": "U2", "text": "I have mild asthma.", "facts": [{"key": "health_condition", "value": "mild asthma", "op": "add"}], "changes": [["add", "health_condition", "mild asthma"]]}
+{"turn": 44, "user": "U2", "text": "Should I get the flu vaccine this year?", "facts": [], "changes": []}
+{"turn": 45, "user": "U2", "text": "thanks", "facts": [], "changes": []}
+{"turn": 46, "user": "U2", "text": "bye", "facts": [], "changes": []}

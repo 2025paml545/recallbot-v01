@@ -1,0 +1,285 @@
+[
+  {
+    "question_id": "Q01",
+    "doc_id": "KB-13",
+    "question": "What does portal error ERR-305 mean?",
+    "gold_span": "The online payment did not complete.",
+    "tags": [
+      "code"
+    ]
+  },
+  {
+    "question_id": "Q02",
+    "doc_id": "KB-13",
+    "question": "How long does an ERR-204 OTP stay valid?",
+    "gold_span": "The one-time password sent to your mobile is valid for 5 minutes.",
+    "tags": [
+      "code"
+    ]
+  },
+  {
+    "question_id": "Q03",
+    "doc_id": "KB-13",
+    "question": "What should I do when the portal shows ERR-409?",
+    "gold_span": "Reschedule the existing booking instead of making a new one.",
+    "tags": [
+      "code"
+    ]
+  },
+  {
+    "question_id": "Q04",
+    "doc_id": "KB-10",
+    "question": "Does LAB-LIPID need fasting?",
+    "gold_span": "LAB-LIPID (lipid profile) costs ₹700 and needs 10 to 12 hours of fasting.",
+    "tags": [
+      "code"
+    ]
+  },
+  {
+    "question_id": "Q05",
+    "doc_id": "KB-10",
+    "question": "When is the LAB-CBC report ready?",
+    "gold_span": "LAB-CBC (complete blood count) costs ₹350, needs no fasting, and the report is ready the same day by 6:00 PM.",
+    "tags": [
+      "code"
+    ]
+  },
+  {
+    "question_id": "Q06",
+    "doc_id": "KB-02",
+    "question": "On which days does DOC-DM04 consult?",
+    "gold_span": "He consults Tuesday, Thursday and Saturday from 3:00 PM to 7:00 PM.",
+    "tags": [
+      "code"
+    ]
+  },
+  {
+    "question_id": "Q07",
+    "doc_id": "KB-16",
+    "question": "What is included in PKG-EXEC?",
+    "gold_span": "PKG-EXEC costs ₹3,999 and includes everything in PKG-BASIC plus LAB-HBA1C, LAB-TSH, LAB-LFT, kidney function test, ECG and chest X-ray, followed by a specialist consultation.",
+    "tags": [
+      "code"
+    ]
+  },
+  {
+    "question_id": "Q08",
+    "doc_id": "KB-11",
+    "question": "How many doses of VAC-HEPB are needed?",
+    "gold_span": "It is given as 3 doses: the second dose 1 month after the first and the third dose 6 months after the first.",
+    "tags": [
+      "code"
+    ]
+  },
+  {
+    "question_id": "Q09",
+    "doc_id": "KB-03",
+    "question": "How long is an APT-FUP slot?",
+    "gold_span": "The slot is 10 minutes long.",
+    "tags": [
+      "code"
+    ]
+  },
+  {
+    "question_id": "Q10",
+    "doc_id": "KB-09",
+    "question": "What discount does CARE-GOLD give?",
+    "gold_span": "CARE-GOLD costs ₹4,999 per year and gives 20% off consultation fees and lab tests",
+    "tags": [
+      "code"
+    ]
+  },
+  {
+    "question_id": "Q11",
+    "doc_id": "KB-09",
+    "question": "Which insurer has the code INS-NH02?",
+    "gold_span": "Nirvana Health Cover (insurer code INS-NH02)",
+    "tags": [
+      "code"
+    ]
+  },
+  {
+    "question_id": "Q12",
+    "doc_id": "KB-19",
+    "question": "What does PRG-DIAB cost per year?",
+    "gold_span": "PRG-DIAB costs ₹6,000 per year.",
+    "tags": [
+      "code"
+    ]
+  },
+  {
+    "question_id": "Q13",
+    "doc_id": "KB-13",
+    "question": "What is error ERR-603?",
+    "gold_span": "Online booking has been blocked for 30 days because of 3 no-shows in 6 months.",
+    "tags": [
+      "code"
+    ]
+  },
+  {
+    "question_id": "Q14",
+    "doc_id": "KB-02",
+    "question": "Who is DOC-PD03?",
+    "gold_span": "Dr. Kavya Iyer (doctor code DOC-PD03) is a pediatrician",
+    "tags": [
+      "code"
+    ]
+  },
+  {
+    "question_id": "Q15",
+    "doc_id": "KB-08",
+    "question": "How much does an APT-TEL teleconsultation cost now?",
+    "gold_span": "A teleconsultation (APT-TEL) costs ₹450 and must be paid online before the call.",
+    "tags": [
+      "code",
+      "new_version"
+    ]
+  },
+  {
+    "question_id": "Q16",
+    "doc_id": "KB-17",
+    "question": "Is there somewhere to leave my car?",
+    "gold_span": "Free basement parking is available for patients for up to 2 hours.",
+    "tags": [
+      "paraphrase"
+    ]
+  },
+  {
+    "question_id": "Q17",
+    "doc_id": "KB-17",
+    "question": "Can my grandmother get in using her wheelchair?",
+    "gold_span": "The entrance has a ramp, all floors are served by lifts",
+    "tags": [
+      "paraphrase"
+    ]
+  },
+  {
+    "question_id": "Q18",
+    "doc_id": "KB-18",
+    "question": "Who do I phone late at night with a non-urgent medical doubt?",
+    "gold_span": "a nurse advice line is available on 040-4000-5678 from 8:00 PM to 11:00 PM every day.",
+    "tags": [
+      "paraphrase"
+    ]
+  },
+  {
+    "question_id": "Q19",
+    "doc_id": "KB-18",
+    "question": "My chest hurts badly right now, what should I do?",
+    "gold_span": "call 108 for an ambulance or go to the nearest hospital emergency department immediately.",
+    "tags": [
+      "paraphrase"
+    ]
+  },
+  {
+    "question_id": "Q20",
+    "doc_id": "KB-17",
+    "question": "Can someone come inside with me when I meet the doctor?",
+    "gold_span": "One attendant may accompany each patient into the consultation room.",
+    "tags": [
+      "paraphrase"
+    ]
+  },
+  {
+    "question_id": "Q21",
+    "doc_id": "KB-14",
+    "question": "How long do you hold on to my old health files?",
+    "gold_span": "Medical records are kept for 7 years from the last visit, as required by law.",
+    "tags": [
+      "paraphrase"
+    ]
+  },
+  {
+    "question_id": "Q22",
+    "doc_id": "KB-17",
+    "question": "If I'm running behind schedule, will I still be seen?",
+    "gold_span": "If you are more than 15 minutes late, the doctor may not be able to see you in your slot and you will be offered the next free slot that day.",
+    "tags": [
+      "paraphrase"
+    ]
+  },
+  {
+    "question_id": "Q23",
+    "doc_id": "KB-17",
+    "question": "Which tongues can the reception people talk in?",
+    "gold_span": "Staff speak English, Hindi, Telugu and Tamil.",
+    "tags": [
+      "paraphrase"
+    ]
+  },
+  {
+    "question_id": "Q24",
+    "doc_id": "KB-15",
+    "question": "Can you drop my tablets at my home?",
+    "gold_span": "The pharmacy delivers medicines within 5 km of the clinic.",
+    "tags": [
+      "paraphrase"
+    ]
+  },
+  {
+    "question_id": "Q25",
+    "doc_id": "KB-11",
+    "question": "Once I've had my jab, do I have to hang around?",
+    "gold_span": "After every injection, patients must wait 15 minutes in the clinic for observation.",
+    "tags": [
+      "paraphrase"
+    ]
+  },
+  {
+    "question_id": "Q26",
+    "doc_id": "KB-06",
+    "question": "Up to how many hours before my visit can I call it off without paying anything?",
+    "gold_span": "Patients can cancel an appointment free of charge up to 24 hours before the appointment time.",
+    "tags": [
+      "new_version"
+    ]
+  },
+  {
+    "question_id": "Q27",
+    "doc_id": "KB-08",
+    "question": "How much does a new consultation with a general physician cost?",
+    "gold_span": "A new consultation (APT-NEW) with a general physician costs ₹600.",
+    "tags": [
+      "new_version"
+    ]
+  },
+  {
+    "question_id": "Q28",
+    "doc_id": "KB-06",
+    "question": "How long do refunds for prepaid appointments take?",
+    "gold_span": "Refunds for prepaid appointments are processed within 5 to 7 working days to the original payment method.",
+    "tags": [
+      "new_version"
+    ]
+  },
+  {
+    "question_id": "Q29",
+    "doc_id": "KB-08",
+    "question": "How much is the registration fee for first-time patients?",
+    "gold_span": "First-time patients pay a one-time registration fee of ₹150.",
+    "tags": [
+      "new_version"
+    ]
+  },
+  {
+    "question_id": "Q30",
+    "doc_id": "KB-20",
+    "question": "What can I ask for if I wait more than 45 minutes past my appointment time?",
+    "gold_span": "the patient can ask for a 50% refund of the consultation fee or a free follow-up visit with the same doctor.",
+    "tags": []
+  },
+  {
+    "question_id": "Q31",
+    "doc_id": "KB-20",
+    "question": "What is the format of a complaint ticket number?",
+    "gold_span": "Every complaint receives a ticket number in the format CMP- followed by five digits",
+    "tags": []
+  },
+  {
+    "question_id": "Q32",
+    "doc_id": "KB-12",
+    "question": "Can a teleconsultation be used for a baby?",
+    "gold_span": "They are not suitable for emergencies, chest pain, breathing difficulty, injuries, or children under 2 years.",
+    "tags": []
+  }
+]

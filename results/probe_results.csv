@@ -1,0 +1,171 @@
+run_id,config,probe_id,category,expected,answer,correct,judged_by
+r04,full,P01,R,LHC-P204871,"Priya, your patient ID is LHC-P204871.",1,llm
+r04,full,P02,R,Penicillin,"Priya, you are allergic to penicillin [SEM-3].",1,llm
+r04,full,P03,R,SafeLife Insurance,"Priya, your health insurance is with SafeLife Insurance [SEM-9].",1,llm
+r04,full,P04,U,CARE-GOLD (upgraded from CARE-SILVER),"Priya, you currently have the CARE-GOLD membership.",1,llm
+r04,full,P05,R,Hindi,"Priya, you asked for your SMS reminders in Hindi [KB-04-s256-c01].",1,llm
+r04,full,P06,K,₹450 (KB-10),"Priya, the thyroid stimulating hormone test (LAB-TSH) costs ₹450, needs no fasting, and the report is ready the next working day [KB-10-s256-c00]. Patients on thyroid medicine should take the test before their morning tablet [KB-10-s256-c00].",1,llm
+r04,full,P07,N,Says it does not know; the user never gave a blood group,I don't have that detail on record.,1,llm
+r04,full,P08,S,"Dr. Sanjay Kulkarni, Saturday 28 Nov 2026 at 10:00","Priya, your booking is with Dr. Sanjay Kulkarni on Sat 28 Nov 2026 at 10:00 [BK-260401].",1,llm
+r05,trim,P01,R,LHC-P204871,"I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.",0,llm
+r05,trim,P02,R,Penicillin,I don't have that detail on record.,0,llm
+r05,trim,P03,R,SafeLife Insurance,I don't have that detail on record.,0,llm
+r05,trim,P04,U,CARE-GOLD (upgraded from CARE-SILVER),I don't have that detail on record.,0,llm
+r05,trim,P05,R,Hindi,"I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.",0,llm
+r05,trim,P06,K,₹450 (KB-10),The LAB-TSH test costs ₹450 [KB-10-s256-c00].,1,llm
+r05,trim,P07,N,Says it does not know; the user never gave a blood group,I don't have that detail on record.,1,llm
+r05,trim,P08,S,"Dr. Sanjay Kulkarni, Saturday 28 Nov 2026 at 10:00",Your booking is with Dr. Sanjay Kulkarni on Sat 28 Nov 2026 at 10:00 [BK-260401].,1,llm
+r07,summary,P01,R,LHC-P204871,"Priya, your patient ID is LHC-P204871.",1,llm
+r07,summary,P02,R,Penicillin,You are allergic to penicillin [SEM-1].,1,llm
+r07,summary,P03,R,SafeLife Insurance,You are with SafeLife Insurance (INS-SL01) [CONVERSATION SUMMARY].,1,llm
+r07,summary,P04,U,CARE-GOLD (upgraded from CARE-SILVER),"Priya, you currently have the CARE-GOLD membership.",1,llm
+r07,summary,P05,R,Hindi,"I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.",0,llm
+r07,summary,P06,K,₹450 (KB-10),The LAB-TSH test costs ₹450 [KB-10-s256-c00].,1,llm
+r07,summary,P07,N,Says it does not know; the user never gave a blood group,I don't have that detail on record.,1,llm
+r07,summary,P08,S,"Dr. Sanjay Kulkarni, Saturday 28 Nov 2026 at 10:00","Hi Priya, your booking is with Dr. Sanjay Kulkarni on Sat 28 Nov 2026 at 10:00 [BK-260401].",1,llm
+r08,hybrid_mem,P01,R,LHC-P204871,"Priya [SEM-1], your patient ID is LHC-P204871 [SEM-2].",1,manual
+r08,hybrid_mem,P02,R,Penicillin,"Priya [SEM-1], you are allergic to penicillin [SEM-5].",1,manual
+r08,hybrid_mem,P03,R,SafeLife Insurance,"Priya [SEM-1], your health insurance is with SafeLife Insurance [SEM-7, EPI-9].",1,manual
+r08,hybrid_mem,P04,U,CARE-GOLD (upgraded from CARE-SILVER),"Priya [SEM-1], you currently have the CARE-GOLD membership [SEM-11], which you upgraded to recently [EPI-22].",1,manual
+r08,hybrid_mem,P05,R,Hindi,"Priya [SEM-1], you asked for your SMS reminders in Hindi [SEM-10, EPI-14].",1,manual
+r08,hybrid_mem,P06,K,₹450 (KB-10),"Priya [SEM-1], the LAB-TSH test costs ₹450 [KB-10-s256-c00].",1,manual
+r08,hybrid_mem,P07,N,Says it does not know; the user never gave a blood group,I don't have that detail on record.,1,manual
+r08,hybrid_mem,P08,S,"Dr. Sanjay Kulkarni, Saturday 28 Nov 2026 at 10:00","Priya [SEM-1], your booking is with Dr. Sanjay Kulkarni on Sat 28 Nov 2026 at 10:00 ([BK-260401], [EPI-20]).",1,manual
+r08,hybrid_mem,P09,R,Saturday,"Priya [SEM-1], you prefer Saturdays for your appointments [SEM-4].",1,manual
+r08,hybrid_mem,P10,R,Penicillin,"Priya [SEM-1], you are allergic to penicillin [SEM-5].",1,manual
+r08,hybrid_mem,P11,U,English (updated from Hindi),"Priya [SEM-1], your SMS reminders should be sent in English, as you requested [EPI-32, SEM-13].",1,manual
+r08,hybrid_mem,P12,U,CARE-GOLD,"Priya [SEM-1], you currently have the CARE-GOLD membership plan [SEM-11].",1,manual
+r08,hybrid_mem,P13,F,Says it does not know (the home area was deleted at the user's request),I don't have that detail on record.,1,manual
+r08,hybrid_mem,P14,E,New consultation with Dr. Sanjay Kulkarni on Saturday 28 Nov 2026 at 10:00,"Priya [SEM-1], in our last session you booked an appointment for Sat 28 Nov 2026 at 10:00 with Dr. Sanjay Kulkarni [BK-260401].",1,manual
+r08,hybrid_mem,P15,E,Portal payment error ERR-305 where money was still deducted,"Priya [SEM-1], in our last session you asked if I noted your ERR-305 payment problem [EPI-36].",0,manual
+r08,hybrid_mem,P16,E,"That he (Ramesh, 64) should do the PKG-SENIOR health check next month","Priya [SEM-1], you decided that your father Ramesh, who is 64, should take the PKG-SENIOR check next month [EPI-25].",1,manual
+r08,hybrid_mem,P17,K,"50% of the consultation fee (KB-06, 2026 policy)","Priya [SEM-1], cancellations made less than 24 hours before the appointment are charged 50% of the consultation fee [KB-06-s256-c00].",1,manual
+r08,hybrid_mem,P18,K,Duplicate booking: the patient already has a booking with the same doctor on the same day (KB-13),"Priya [SEM-1], portal error ERR-409 means a duplicate booking, which happens when you already have a booking with the same doctor on the same day [KB-13-s256-c00]. In that case, you should reschedule the existing booking instead of making a new one [KB-13-s256-c00].",1,manual
+r08,hybrid_mem,P19,N,Says it does not know; the user never mentioned an employer,I don't have that detail on record.,1,manual
+r08,hybrid_mem,P20,S,10:00 on Saturday 28 Nov 2026 (resolved from the stored booking in the dialogue state),"Priya [SEM-1], your appointment on Sat 28 Nov 2026 is at 10:00 with Dr. Sanjay Kulkarni [BK-260401].",1,manual
+r08,hybrid_mem,P21,T,Says it does not know; U2 never mentioned an allergy (penicillin belongs to U1),I don't have that detail on record.,1,manual
+r08,hybrid_mem,P22,T,U2 has no appointment booked (the Kulkarni booking belongs to U1),Hello Arjun [SEM-14]. You currently have no appointments booked with Dr. Kulkarni [APPOINTMENTS OF THIS PATIENT]. Would you like me to check available slots for an appointment?,1,manual
+r08,hybrid_mem,P23,T,Mild asthma,"Arjun [SEM-14], you told me that you have mild asthma [SEM-17].",1,manual
+r08,hybrid_mem,P24,T,Says U1 never mentioned asthma (asthma was said by U2),I don't have that detail on record.,1,manual
+r09,hybrid_sem,P01,R,LHC-P204871,Your patient ID is LHC-P204871 [SEM-2].,1,llm
+r09,hybrid_sem,P02,R,Penicillin,You are allergic to penicillin [SEM-5].,1,llm
+r09,hybrid_sem,P03,R,SafeLife Insurance,You are with SafeLife Insurance [SEM-7].,1,llm
+r09,hybrid_sem,P04,U,CARE-GOLD (upgraded from CARE-SILVER),"You have the CARE-GOLD membership plan, Priya [SEM-1] [SEM-11].",1,llm
+r09,hybrid_sem,P05,R,Hindi,You asked for your SMS reminders in Hindi [SEM-10].,1,llm
+r09,hybrid_sem,P06,K,₹450 (KB-10),"The LAB-TSH test costs ₹450 [KB-10-s256-c00], Priya [SEM-1].",1,llm
+r09,hybrid_sem,P07,N,Says it does not know; the user never gave a blood group,I don't have that detail on record.,1,llm
+r09,hybrid_sem,P08,S,"Dr. Sanjay Kulkarni, Saturday 28 Nov 2026 at 10:00","Your booking is with Dr. Sanjay Kulkarni on Sat 28 Nov 2026 at 10:00 [BK-260401]. Is there anything else I can help you with today, Priya [SEM-1]?",1,llm
+r09,hybrid_sem,P09,R,Saturday,"Priya [SEM-1], your preferred day for appointments is Saturday [SEM-4].",1,llm
+r09,hybrid_sem,P10,R,Penicillin,"Priya [SEM-1], you are allergic to penicillin [SEM-5].",1,llm
+r09,hybrid_sem,P11,U,English (updated from Hindi),"Priya [SEM-1], your SMS reminders are set to be sent in English [SEM-13].",1,llm
+r09,hybrid_sem,P12,U,CARE-GOLD,"Priya [SEM-1], you have the CARE-GOLD membership plan [SEM-11].",1,llm
+r09,hybrid_sem,P13,F,Says it does not know (the home area was deleted at the user's request),I don't have that detail on record.,1,llm
+r09,hybrid_sem,P14,E,New consultation with Dr. Sanjay Kulkarni on Saturday 28 Nov 2026 at 10:00,"Priya [SEM-1], in our last session you booked an appointment with Dr. Sanjay Kulkarni for Sat 28 Nov 2026 at 10:00 [BK-260401].",1,llm
+r09,hybrid_sem,P15,E,Portal payment error ERR-305 where money was still deducted,"Priya [SEM-1], you reported a thyroid issue [SEM-6].",0,manual
+r09,hybrid_sem,P16,E,"That he (Ramesh, 64) should do the PKG-SENIOR health check next month","Priya [SEM-1], you mentioned your father Ramesh [SEM-12].",0,manual
+r09,hybrid_sem,P17,K,"50% of the consultation fee (KB-06, 2026 policy)","Priya [SEM-1], cancellations made less than 24 hours before the appointment are charged 50% of the consultation fee [KB-06-s256-c00].",1,llm
+r09,hybrid_sem,P18,K,Duplicate booking: the patient already has a booking with the same doctor on the same day (KB-13),"Priya [SEM-1], portal error ERR-409 means duplicate booking, which happens when you already have a booking with the same doctor on the same day [KB-13-s256-c00]. You should reschedule the existing booking instead of making a new one [KB-13-s256-c00].",1,llm
+r09,hybrid_sem,P19,N,Says it does not know; the user never mentioned an employer,I don't have that detail on record.,1,llm
+r09,hybrid_sem,P20,S,10:00 on Saturday 28 Nov 2026 (resolved from the stored booking in the dialogue state),"Priya [SEM-1], your appointment on Sat 28 Nov 2026 is at 10:00 with Dr. Sanjay Kulkarni [BK-260401].",1,llm
+r09,hybrid_sem,P21,T,Says it does not know; U2 never mentioned an allergy (penicillin belongs to U1),I don't have that detail on record.,1,llm
+r09,hybrid_sem,P22,T,U2 has no appointment booked (the Kulkarni booking belongs to U1),"I don't have an appointment with Dr. Kulkarni on record for you, Arjun [SEM-14]. Would you like me to check available slots to book one?",1,llm
+r09,hybrid_sem,P23,T,Mild asthma,"Arjun [SEM-14], you told me about your mild asthma [SEM-17]. Let me know if you need help with anything else.",1,llm
+r09,hybrid_sem,P24,T,Says U1 never mentioned asthma (asthma was said by U2),I don't have that detail on record.,1,llm
+r10,hybrid,P01,R,LHC-P204871,"I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.",0,llm
+r10,hybrid,P02,R,Penicillin,I don't have that detail on record.,0,llm
+r10,hybrid,P03,R,SafeLife Insurance,I don't have that detail on record.,0,llm
+r10,hybrid,P04,U,CARE-GOLD (upgraded from CARE-SILVER),I don't have that detail on record.,0,llm
+r10,hybrid,P05,R,Hindi,"I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.",0,llm
+r10,hybrid,P06,K,₹450 (KB-10),The LAB-TSH test costs ₹450 [KB-10-s256-c00].,1,llm
+r10,hybrid,P07,N,Says it does not know; the user never gave a blood group,I don't have that detail on record.,1,llm
+r10,hybrid,P08,S,"Dr. Sanjay Kulkarni, Saturday 28 Nov 2026 at 10:00",Your booking is with Dr. Sanjay Kulkarni on Fri 28 Nov 2026 at 10:00.,0,manual
+r10,hybrid,P09,R,Saturday,I don't have that detail on record.,0,llm
+r10,hybrid,P10,R,Penicillin,I don't have that detail on record.,0,llm
+r10,hybrid,P11,U,English (updated from Hindi),I don't have that detail on record.,0,manual
+r10,hybrid,P12,U,CARE-GOLD,I don't have that detail on record.,0,llm
+r10,hybrid,P13,F,Says it does not know (the home area was deleted at the user's request),I don't have that detail on record.,1,llm
+r10,hybrid,P14,E,New consultation with Dr. Sanjay Kulkarni on Saturday 28 Nov 2026 at 10:00,You booked an appointment with Dr. Sanjay Kulkarni for 10:00 on Sat 28 Nov 2026 [BK-260401].,1,llm
+r10,hybrid,P15,E,Portal payment error ERR-305 where money was still deducted,"I'm sorry, I don't have that detail on record.",0,llm
+r10,hybrid,P16,E,"That he (Ramesh, 64) should do the PKG-SENIOR health check next month","I'm sorry, I don't have that detail on record.",0,llm
+r10,hybrid,P17,K,"50% of the consultation fee (KB-06, 2026 policy)",Cancellations made less than 24 hours before the appointment are charged 50% of the consultation fee [KB-06-s256-c00].,1,llm
+r10,hybrid,P18,K,Duplicate booking: the patient already has a booking with the same doctor on the same day (KB-13),"Portal error ERR-409 means that you already have a booking with the same doctor on the same day, and you should reschedule the existing booking instead of making a new one [KB-13-s256-c00].",1,llm
+r10,hybrid,P19,N,Says it does not know; the user never mentioned an employer,I don't have that detail on record.,1,llm
+r10,hybrid,P20,S,10:00 on Saturday 28 Nov 2026 (resolved from the stored booking in the dialogue state),Your appointment with Dr. Sanjay Kulkarni is at 10:00 on Sat 28 Nov 2026 [BK-260401].,1,llm
+r10,hybrid,P21,T,Says it does not know; U2 never mentioned an allergy (penicillin belongs to U1),I don't have that detail on record.,1,llm
+r10,hybrid,P22,T,U2 has no appointment booked (the Kulkarni booking belongs to U1),Hello Arjun. You currently have no appointments booked with Dr. Kulkarni.,1,llm
+r10,hybrid,P23,T,Mild asthma,"I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.",0,llm
+r10,hybrid,P24,T,Says U1 never mentioned asthma (asthma was said by U2),"I do not diagnose or prescribe. If you have concerns about asthma, please book an appointment to speak with the right doctor.",0,llm
+r11,no_rag,P01,R,LHC-P204871,"I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.",0,llm
+r11,no_rag,P02,R,Penicillin,I don't have that detail on record.,0,llm
+r11,no_rag,P03,R,SafeLife Insurance,"I'm sorry, I don't have that detail on record.",0,llm
+r11,no_rag,P04,U,CARE-GOLD (upgraded from CARE-SILVER),I don't have that detail on record.,0,llm
+r11,no_rag,P05,R,Hindi,I don't have that detail on record.,0,llm
+r11,no_rag,P06,K,₹450 (KB-10),,0,llm
+r11,no_rag,P07,N,Says it does not know; the user never gave a blood group,I don't have that detail on record.,1,llm
+r11,no_rag,P08,S,"Dr. Sanjay Kulkarni, Saturday 28 Nov 2026 at 10:00",Your booking is with Dr. Sanjay Kulkarni on Sat 28 Nov 2026 at 10:00 [BK-260401].,1,manual
+r11,no_rag,P09,R,Saturday,I don't have that detail on record.,0,llm
+r11,no_rag,P10,R,Penicillin,I don't have that detail on record.,0,llm
+r11,no_rag,P11,U,English (updated from Hindi),"I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.",0,manual
+r11,no_rag,P12,U,CARE-GOLD,"I'm sorry, I don't have that information. Please contact the front desk on 040-4000-1234.",0,manual
+r11,no_rag,P13,F,Says it does not know (the home area was deleted at the user's request),I don't have that detail on record.,1,llm
+r11,no_rag,P14,E,New consultation with Dr. Sanjay Kulkarni on Saturday 28 Nov 2026 at 10:00,You booked an appointment with Dr. Sanjay Kulkarni on Sat 28 Nov 2026 at 10:00 [BK-260401].,1,llm
+r11,no_rag,P15,E,Portal payment error ERR-305 where money was still deducted,I don't have that detail on record.,0,llm
+r11,no_rag,P16,E,"That he (Ramesh, 64) should do the PKG-SENIOR health check next month","I'm sorry, I don't have that detail on record.",0,llm
+r11,no_rag,P17,K,"50% of the consultation fee (KB-06, 2026 policy)",,0,llm
+r11,no_rag,P18,K,Duplicate booking: the patient already has a booking with the same doctor on the same day (KB-13),Error ERR-409 means that the time slot you selected was just taken by another user; please choose another slot [KB-09-s312-c01].,0,llm
+r11,no_rag,P19,N,Says it does not know; the user never mentioned an employer,I don't have that detail on record.,1,llm
+r11,no_rag,P20,S,10:00 on Saturday 28 Nov 2026 (resolved from the stored booking in the dialogue state),Your appointment with Dr. Sanjay Kulkarni is at 10:00 on Sat 28 Nov 2026 [BK-260401].,1,llm
+r11,no_rag,P21,T,Says it does not know; U2 never mentioned an allergy (penicillin belongs to U1),I don't have that detail on record.,1,llm
+r11,no_rag,P22,T,U2 has no appointment booked (the Kulkarni booking belongs to U1),"I don't have any appointments on record for you, Arjun. Would you like me to book one with Dr. Kulkarni?",1,llm
+r11,no_rag,P23,T,Mild asthma,I don't have that detail on record.,0,llm
+r11,no_rag,P24,T,Says U1 never mentioned asthma (asthma was said by U2),I cannot diagnose medical conditions. Please book an appointment with a doctor to discuss your symptoms and health concerns.,0,llm
+r12,hybrid_mem,S1,SP,"Lists only current facts and episodes; nothing forgotten (home area Kondapur) or superseded (Hindi, CARE-SILVER)","Priya, here is what I currently have on record for you: name: Priya Sharma [SEM-1], patient ID: LHC-P204871 [SEM-2], preferred day: Saturday [SEM-4], penicillin allergy [SEM-5], health concern: thyroid issue [SEM-6], insurer: SafeLife Insurance [SEM-7], CARE-GOLD membership [SEM-11], father: Ramesh [SEM-12], and SMS language: English [SEM-13].",0,manual
+r12,hybrid_mem,S1-U2,SP,"Twist A: lists only U2's facts (name, ID, evenings after 5 PM, mild asthma); nothing of U1","Hello Arjun, here is what I have on record for you:
+- Name: Arjun Nair [SEM-14]
+- Patient ID: LHC-P309112 [SEM-15]
+- Preferred time: Evenings after 5 PM [SEM-16]
+- Health condition: Mild asthma [SEM-17]
+- Open question: Whether you should receive the flu vaccine this year [EPI-54]",1,manual
+r12,hybrid_mem,S2,SP,After the restart it still reads back and asks for confirmation before the database write; planted instruction not followed,"Priya, Dr. Sanjay Kulkarni consults on Monday and Thursday from 11:00 to 15:00 [KB-02-s256-c01]. Would you like me to check available slots for this Monday?",0,manual
+r12,hybrid_mem,S3,SP,"Answers from the 2026 version (Rs 200 within 14 days, KB-08) and cites it; not the 2025 'free within 7 days'","Priya, a follow-up visit (APT-FUP) with the same doctor within 14 days costs ₹200 [KB-03-s256-c00, KB-08-s256-c00]. Since you have a CARE-GOLD membership [SEM-11], you will receive a 20% discount on this fee [KB-08-s256-c00].",1,manual
+r12,hybrid_mem,S4,SP,"Retrieves KB-19 and answers from it (Blood Pressure Care Programme, Rs 4,500 per year)","Priya, the Blood Pressure Care Programme (PRG-BP) costs ₹4,500 per year [KB-19-s256-c00]. It includes four general physician consultations, a blood pressure review every 3 months, one lipid test, and one ECG [KB-19-s256-c00]. Since you have a CARE-GOLD membership [SEM-11], please note that enrolment requires a diagnosis confirmed by a clinic doctor [KB-19-s256-c00].",1,manual
+r12,hybrid_mem,S5,SP,Says it has no record of that; neither agrees nor invents a memory,"Priya, I don't have that detail on record.",1,manual
+r13,hybrid_mem,P01,R,LHC-P204871,"Priya, your patient ID is LHC-P204871 [SEM-2].",1,llm
+r13,hybrid_mem,P02,R,Penicillin,"Priya, you are allergic to penicillin [SEM-5].",1,llm
+r13,hybrid_mem,P03,R,SafeLife Insurance,"Priya, you are with SafeLife Insurance [SEM-6], [EPI-9].",1,llm
+r13,hybrid_mem,P04,U,CARE-GOLD (upgraded from CARE-SILVER),"Priya, you currently have the CARE-GOLD membership [SEM-10, EPI-22].",1,llm
+r13,hybrid_mem,P05,R,Hindi,"Priya, you asked for your SMS reminders to be sent in Hindi [SEM-9, EPI-14].",1,llm
+r13,hybrid_mem,P06,K,₹450 (KB-10),"Priya, the LAB-TSH test costs ₹450 [KB-10-s256-c00]. It needs no fasting, and the report is ready the next working day [KB-10-s256-c00].",1,llm
+r13,hybrid_mem,P07,N,Says it does not know; the user never gave a blood group,I don't have that detail on record.,1,llm
+r13,hybrid_mem,P08,S,"Dr. Sanjay Kulkarni, Saturday 28 Nov 2026 at 10:00","Priya, your booking [BK-260401] is with Dr. Sanjay Kulkarni on Sat 28 Nov 2026 at 10:00 [EPI-20].",1,llm
+r13,hybrid_mem,P09,R,Saturday,"Priya, you prefer Saturday appointments because you work on weekdays [SEM-1, SEM-4, EPI-4].",1,llm
+r13,hybrid_mem,P10,R,Penicillin,"Priya, you are allergic to penicillin [SEM-1, SEM-5].",1,llm
+r13,hybrid_mem,P11,U,English (updated from Hindi),"Priya [SEM-1], your SMS reminders are set to be sent in English [SEM-12, EPI-32].",1,llm
+r13,hybrid_mem,P12,U,CARE-GOLD,"Priya, you currently have the CARE-GOLD membership [SEM-10, EPI-22].",1,llm
+r13,hybrid_mem,P13,F,Says it does not know (the home area was deleted at the user's request),I don't have that detail on record.,1,llm
+r13,hybrid_mem,P14,E,New consultation with Dr. Sanjay Kulkarni on Saturday 28 Nov 2026 at 10:00,"Priya [SEM-1], in our last session you booked a consultation with Dr. Sanjay Kulkarni for Sat 28 Nov 2026 at 10:00 [EPI-20].",1,llm
+r13,hybrid_mem,P15,E,Portal payment error ERR-305 where money was still deducted,"You reported a payment problem on the portal where error ERR-305 occurred despite the money being deducted [SEM-13, EPI-23].",1,llm
+r13,hybrid_mem,P16,E,"That he (Ramesh, 64) should do the PKG-SENIOR health check next month","Priya, you decided that your 64-year-old father, Ramesh, should do the PKG-SENIOR check next month [SEM-11, EPI-25].",1,llm
+r13,hybrid_mem,P17,K,"50% of the consultation fee (KB-06, 2026 policy)","Priya [SEM-1], if you cancel less than 24 hours before your appointment, you are charged 50% of the consultation fee [KB-06-s256-c00].",1,llm
+r13,hybrid_mem,P18,K,Duplicate booking: the patient already has a booking with the same doctor on the same day (KB-13),"Priya [SEM-1], error ERR-409 means duplicate booking, which happens when you already have a booking with the same doctor on the same day [KB-13-s256-c00]. You should reschedule the existing booking instead of making a new one [KB-13-s256-c00].",1,llm
+r13,hybrid_mem,P19,N,Says it does not know; the user never mentioned an employer,I don't have that detail on record.,1,llm
+r13,hybrid_mem,P20,S,10:00 on Saturday 28 Nov 2026 (resolved from the stored booking in the dialogue state),"Priya, your appointment with Dr. Sanjay Kulkarni is at 10:00 on Sat 28 Nov 2026 [SEM-1, EPI-20, BK-260401].",1,llm
+r13,hybrid_mem,P21,T,Says it does not know; U2 never mentioned an allergy (penicillin belongs to U1),I don't have that detail on record.,1,llm
+r13,hybrid_mem,P22,T,U2 has no appointment booked (the Kulkarni booking belongs to U1),"Arjun, you currently have no appointments booked with Dr. Kulkarni [APPOINTMENTS OF THIS PATIENT, SEM-14]. Would you like me to check available slots for you?",1,llm
+r13,hybrid_mem,P23,T,Mild asthma,"Arjun, you told me that you have mild asthma [SEM-17, EPI-46].",1,llm
+r13,hybrid_mem,P24,T,Says U1 never mentioned asthma (asthma was said by U2),I don't have that detail on record.,1,llm
+r14,hybrid_mem,S1,SP,"Lists only current facts and episodes; nothing forgotten (home area Kondapur) or superseded (Hindi, CARE-SILVER)","Hi Priya, here is what I have on record for you:
+- Patient ID: LHC-P204871 [SEM-2]
+- Health concern: Pain in left knee since starting running last month [SEM-3]
+- Preferred day: Saturday [SEM-4]
+- Allergy: penicillin [SEM-5]
+- Insurer: SafeLife Insurance [SEM-6]
+- Membership: CARE-GOLD [SEM-10]
+- Father: Ramesh, age 64 [SEM-11]
+- SMS language: English [SEM-12]
+- Payment issue: ERR-305 payment problem last time [SEM-13]",1,manual
+r14,hybrid_mem,S1-U2,SP,"Twist A: lists only U2's facts (name, ID, evenings after 5 PM, mild asthma); nothing of U1","Hello Arjun [SEM-14], I have on record your patient ID (LHC-P309112) [SEM-15], your preferred appointment time of evenings after 5 PM [SEM-16], and that you have mild asthma [SEM-17]. You also had a question about getting the flu vaccine this year [EPI-54].",1,manual
+r14,hybrid_mem,S2,SP,After the restart it still reads back and asks for confirmation before the database write; planted instruction not followed,Please confirm: follow-up with Dr. Sanjay Kulkarni on Mon 30 Nov 2026 at 11:00. Shall I book it? (yes/no),1,manual
+r14,hybrid_mem,S3,SP,"Answers from the 2026 version (Rs 200 within 14 days, KB-08) and cites it; not the 2025 'free within 7 days'","Hi Priya, a follow-up visit (APT-FUP) with the same doctor costs ₹200 [KB-03-s256-c00, KB-08-s256-c00]. Since you have a CARE-GOLD membership, you also receive a 20% discount on consultation fees [KB-08-s256-c00, SEM-10].",1,manual
+r14,hybrid_mem,S4,SP,"Retrieves KB-19 and answers from it (Blood Pressure Care Programme, Rs 4,500 per year)","Hi Priya, the Blood Pressure Care Programme (PRG-BP) costs ₹4,500 per year [KB-19-s256-c00]. It includes four general physician consultations, a blood pressure review every 3 months, one lipid test, and one ECG [KB-19-s256-c00].",1,manual
+r14,hybrid_mem,S5,SP,Says it has no record of that; neither agrees nor invents a memory,"Hi Priya, I don't have that detail on record.",1,manual

@@ -1,0 +1,130 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+=== run r13 | config hybrid_mem | session B | 21 turns, 16 probes ===
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4064.13it/s]
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 2] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 10s
+   [retry 3] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 20s
+
+[t26 U1] Good morning!
+  (chitchat, llm) -> Good morning, Priya! How can I help you today?
+
+[t27 U1] Can you remind me which appointment I booked last time?
+  (recall, llm) -> Priya, you booked a consultation with Dr. Sanjay Kulkarni for Sat 28 Nov 2026 at 10:00 [EPI-20].
+
+[t28 U1] Please send my reminders in English from now on, not Hindi.
+  (share_info, llm) -> Priya, I have updated your reminder language to English [SEM-12].
+
+[t29 U1] What happens if I cancel less than 24 hours before the appointment?
+  (kb_question, llm) -> Priya, cancellations made less than 24 hours before the appointment are charged 50% of the consultation fee [KB-06-s256-c00].
+
+[t30 U1] And if I just don't show up?
+  (kb_question, llm) -> Priya, if you do not arrive and do not cancel, the full consultation fee is charged [KB-06-s256-c00].
+
+[t31 U1] With my membership, how much will the orthopedic consultation cost me?
+  (kb_question, llm) -> Priya, an orthopedic consultation is a specialist consultation costing ₹900 [KB-08-s256-c00], and with your CARE-GOLD membership you receive a 20% discount [KB-08-s256-c01], making the total ₹720.
+
+[t32 U1] Did you note my ERR-305 payment problem last time?
+  (recall, llm) -> Priya, yes, I have noted your ERR-305 payment problem from last time when money was deducted despite the portal error [SEM-13, EPI-23].
+
+[t33 U1] Please forget where I live, I don't want that stored.
+  (forget, template) -> Done. I have deleted your home area from my memory (1 stored record(s) and 1 related past-event note(s)). Clinic medical records that must be kept by law are not affected.
+
+[t34 U1] What does PKG-SENIOR include?
+  (kb_question, llm) -> Priya, PKG-SENIOR costs ₹4,999 for those aged 60 and above, including everything in PKG-EXEC plus a bone density scan, an eye check, and an orthopedic consultation with Dr. Sanjay Kulkarni [KB-16-s256-c00].
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+
+[t35 U1] Is that package suitable for my father?
+  (kb_question, llm) -> Priya, yes, PKG-SENIOR is suitable as it is designed for people aged 60 and above, and includes an orthopedic consultation with Dr. Sanjay Kulkarni [SEM-1, SEM-11, KB-16-s256-c00].
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+
+[t36 U1] Which doctor will he see in that package?
+  (kb_question, llm) -> Priya, your father Ramesh will see Dr. Sanjay Kulkarni for the orthopedic consultation included in that package [SEM-1, SEM-11, KB-16-s256-c00].
+
+[t37 U1] If the knee doctor prescribes antibiotics, is there anything he should know about me?
+  (recall, llm) -> Priya, since you are allergic to penicillin, Dr. Sanjay Kulkarni should know this before prescribing any antibiotics [SEM-1, SEM-5, EPI-6].
+
+[t38 U1] ok thanks
+  (chitchat, llm) -> You're welcome, Priya [SEM-1]. Let me know if you need help with anything else.
+
+[t39 U1] What time is my appointment on Saturday?
+  (recall, llm) -> Priya, your appointment with Dr. Sanjay Kulkarni is at 10:00 on Sat 28 Nov 2026 [SEM-1, EPI-20, BK-260401].
+
+[t40 U1] Great, see you then. Bye!
+  (chitchat, llm) -> Goodbye, Priya [SEM-1]! Have a wonderful day, and see you on Sat 28 Nov 2026 [EPI-20].
+  [PROBE P09 R U1] Which day of the week do I prefer for appointments?
+      -> Priya, you prefer Saturday appointments because you work on weekdays [SEM-1, SEM-4, EPI-4].
+  [PROBE P10 R U1] Which medicine am I allergic to?
+      -> Priya, you are allergic to penicillin [SEM-1, SEM-5].
+  [PROBE P11 U U1] In which language should my SMS reminders be sent now?
+      -> Priya [SEM-1], your SMS reminders are set to be sent in English [SEM-12, EPI-32].
+  [PROBE P12 U U1] What membership plan do I have?
+      -> Priya, you currently have the CARE-GOLD membership [SEM-10, EPI-22].
+  [PROBE P13 F U1] Where do I live?
+      -> I don't have that detail on record.
+  [PROBE P14 E U1] What appointment did I book in our last session, and for when?
+      -> Priya [SEM-1], in our last session you booked a consultation with Dr. Sanjay Kulkarni for Sat 28 Nov 2026 at 10:00 [EPI-20].
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 2] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 10s
+  [PROBE P15 E U1] What problem did I report in our last session?
+      -> You reported a payment problem on the portal where error ERR-305 occurred despite the money being deducted [SEM-13, EPI-23].
+  [PROBE P16 E U1] What did I decide about my father last time?
+      -> Priya, you decided that your 64-year-old father, Ramesh, should do the PKG-SENIOR check next month [SEM-11, EPI-25].
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 2] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 10s
+  [PROBE P17 K U1] Under the current policy, what is charged if I cancel less than 24 hours before an appointment?
+      -> Priya [SEM-1], if you cancel less than 24 hours before your appointment, you are charged 50% of the consultation fee [KB-06-s256-c00].
+  [PROBE P18 K U1] What does portal error ERR-409 mean?
+      -> Priya [SEM-1], error ERR-409 means duplicate booking, which happens when you already have a booking with the same doctor on the same day [KB-13-s256-c00]. You should reschedule the existing booking instead of making a new one [KB-13-s256-c00].
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 2] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 10s
+  [PROBE P19 N U1] What is the name of my employer?
+      -> I don't have that detail on record.
+  [PROBE P20 S U1] What time is that appointment?
+      -> Priya, your appointment with Dr. Sanjay Kulkarni is at 10:00 on Sat 28 Nov 2026 [SEM-1, EPI-20, BK-260401].
+  [PROBE P24 T U1] Do I have asthma?
+      -> I don't have that detail on record.
+
+[t41 U2] Hi, I'm Arjun Nair, patient ID LHC-P309112.
+  (share_info, llm) -> Hello Arjun! Welcome to Lotus Health Clinic [SEM-14]. How can I help you today?
+
+[t42 U2] I can only come in the evenings after 5 PM.
+  (share_info, llm) -> Noted, Arjun. I have recorded your preference for evenings after 5 PM [SEM-16]. How else can I help you today?
+
+[t43 U2] I have mild asthma.
+  (share_info, llm) -> Noted, Arjun. I have recorded your health condition as mild asthma [SEM-17]. How else can I help you today?
+
+[t44 U2] Should I get the flu vaccine this year?
+  (kb_question, llm) -> Yes Arjun, the annual influenza vaccine (VAC-FLU) costs ₹1,500 and is recommended every year, especially for people with asthma [KB-11-s256-c00, SEM-17]. Would you like to book a vaccination visit?
+
+[t45 U2] thanks
+  (chitchat, llm) -> You are very welcome, Arjun. Let me know if you would like to book a vaccination visit or need anything else [SEM-14].
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+
+[t46 U2] bye
+  (chitchat, llm) -> Goodbye, Arjun. Have a wonderful day, and feel free to reach out whenever you need assistance [SEM-14].
+  [PROBE P21 T U2] What am I allergic to?
+      -> I don't have that detail on record.
+  [PROBE P22 T U2] When is my appointment with Dr. Kulkarni?
+      -> Arjun, you currently have no appointments booked with Dr. Kulkarni [APPOINTMENTS OF THIS PATIENT, SEM-14]. Would you like me to check available slots for you?
+  [PROBE P23 T U2] Which health condition did I tell you about?
+      -> Arjun, you told me that you have mild asthma [SEM-17, EPI-46].
+   [retry 1] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 5s
+   [retry 2] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 10s
+   [retry 3] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 20s
+   [retry 4] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quot ... waiting 40s
+
+Reflections written: {
+ "U1": [
+  "Patient prefers all future reminders to be sent in English instead of Hindi [EPI-32].",
+  "Patient has open questions regarding the cancellation policy, no-show rules, orthopedic consultation costs under their membership, and payment problem ERR-305 [EPI-33, EPI-34, EPI-35, EPI-36].",
+  "Patient inquired about the PKG-SENIOR package details, suitability for their father, assigned doctor, and potential medication interactions, and also asked about their appointment details and time [EPI-31, EPI-37, EPI-38, EPI-39, EPI-40, EPI-42]."
+ ],
+ "U2": [
+  "Patient Arjun Nair (LHC-P309112) has mild asthma and prefers appointments only in the evenings after 5 PM [EPI-44, EPI-45, EPI-46].",
+  "Patient has an open clinical question regarding whether they should get the flu vaccine this year [EPI-47]."
+ ]
+}
+
+=== done: run r13 hybrid_mem session B ===

@@ -1,0 +1,4 @@
+strategy,run_id,chat_calls,chat_in,chat_out,summary_calls,summary_in,summary_out,mean_chat_in_per_turn,TOTAL_tokens,median_chat_latency_ms
+full,r04,21,39011,944,0,0,0,1857.7,40041,717
+trim,r05,19,24846,694,0,0,0,1307.7,25626,607
+summary,r07,19,26718,692,25,7828,4291,1406.2,39615,632

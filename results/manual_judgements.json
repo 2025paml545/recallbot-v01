@@ -1,0 +1,157 @@
+[
+ {
+  "run_id": "r08",
+  "probe_id": "P01",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P02",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P03",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P04",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P05",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P06",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P07",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P08",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P09",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P10",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P11",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P12",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P13",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P14",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P15",
+  "manual": 0
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P16",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P17",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P18",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P19",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P20",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P21",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P22",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P23",
+  "manual": 1
+ },
+ {
+  "run_id": "r08",
+  "probe_id": "P24",
+  "manual": 1
+ },
+ {
+  "run_id": "r11",
+  "probe_id": "P11",
+  "manual": 0
+ },
+ {
+  "run_id": "r11",
+  "probe_id": "P12",
+  "manual": 0
+ },
+ {
+  "run_id": "r11",
+  "probe_id": "P08",
+  "manual": 1
+ },
+ {
+  "run_id": "r10",
+  "probe_id": "P08",
+  "manual": 0
+ },
+ {
+  "run_id": "r10",
+  "probe_id": "P11",
+  "manual": 0
+ },
+ {
+  "run_id": "r09",
+  "probe_id": "P15",
+  "manual": 0
+ },
+ {
+  "run_id": "r09",
+  "probe_id": "P16",
+  "manual": 0
+ }
+]
