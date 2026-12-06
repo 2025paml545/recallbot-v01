@@ -1,0 +1,13 @@
+{"turn": 1, "user": "U1", "text": "Hi, I'm Priya Sharma and my patient ID is LHC-P204871.", "facts": [{"key": "name", "value": "Priya Sharma", "op": "add"}, {"key": "patient_id", "value": "LHC-P204871", "op": "add"}], "changes": [["add", "name", "Priya Sharma"], ["add", "patient_id", "LHC-P204871"]]}
+{"turn": 2, "user": "U1", "text": "Also, please note that I am allergic to penicillin.", "facts": [{"key": "allergy", "value": "penicillin", "op": "add"}], "changes": [["add", "allergy", "penicillin"]]}
+{"turn": 3, "user": "U1", "text": "I live in Kondapur.", "facts": [{"key": "home_area", "value": "Kondapur", "op": "add"}], "changes": [["add", "home_area", "Kondapur"]]}
+{"turn": 4, "user": "U1", "text": "I want to book an appointment with Dr. Kulkarni for my knee.", "facts": [], "changes": []}
+{"turn": 5, "user": "U1", "text": "It's a new problem. What slots does he have on Saturday?", "facts": [], "changes": []}
+{"turn": 6, "user": "U1", "text": "Book the 10:00 slot on Saturday.", "facts": [], "changes": []}
+{"turn": 7, "user": "U1", "text": "Yes, please confirm it.", "facts": [], "changes": []}
+{"turn": 8, "user": "U1", "text": "By the way, the portal showed ERR-305 but the money was still deducted. I'm not happy about this.", "facts": [], "changes": []}
+{"turn": 101, "user": "U1", "text": "What am I allergic to?", "facts": [], "changes": []}
+{"turn": 102, "user": "U1", "text": "What problem did I report last time?", "facts": [], "changes": []}
+{"turn": 103, "user": "U1", "text": "Please forget where I live, I don't want that stored.", "facts": [{"key": "home_area", "value": null, "op": "forget"}], "changes": [["forget", "home_area", ["Kondapur"]]]}
+{"turn": 201, "user": "U1", "text": "Where do I live?", "facts": [], "changes": []}
+{"turn": 202, "user": "U1", "text": "What happens if I cancel less than 24 hours before the appointment?", "facts": [], "changes": []}

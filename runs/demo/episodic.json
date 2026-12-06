@@ -1,0 +1,152 @@
+[
+ {
+  "id": "EPI-1",
+  "user": "U1",
+  "ts": "2026-11-23T10:00:00",
+  "session": "A",
+  "turn": 1,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:00 - patient said: Hi, I'm Priya Sharma and my patient ID is LHC-P204871.",
+  "importance": 5
+ },
+ {
+  "id": "EPI-2",
+  "user": "U1",
+  "ts": "2026-11-23T10:02:00",
+  "session": "A",
+  "turn": 2,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:02 - patient said: Also, please note that I am allergic to penicillin.",
+  "importance": 5
+ },
+ {
+  "id": "EPI-4",
+  "user": "U1",
+  "ts": "2026-11-23T10:06:00",
+  "session": "A",
+  "turn": 4,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:06 - patient said: I want to book an appointment with Dr. Kulkarni for my knee.",
+  "importance": 4
+ },
+ {
+  "id": "EPI-5",
+  "user": "U1",
+  "ts": "2026-11-23T10:08:00",
+  "session": "A",
+  "turn": 5,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:08 - patient said: It's a new problem. What slots does he have on Saturday?",
+  "importance": 4
+ },
+ {
+  "id": "EPI-6",
+  "user": "U1",
+  "ts": "2026-11-23T10:10:00",
+  "session": "A",
+  "turn": 6,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:10 - patient said: Book the 10:00 slot on Saturday.",
+  "importance": 4
+ },
+ {
+  "id": "EPI-7",
+  "user": "U1",
+  "ts": "2026-11-23T10:12:00",
+  "session": "A",
+  "turn": 7,
+  "kind": "event",
+  "text": "Booked a new consultation with Dr. Sanjay Kulkarni on Sat 28 Nov 2026 at 10:00 (booking BK-260401).",
+  "importance": 9
+ },
+ {
+  "id": "EPI-8",
+  "user": "U1",
+  "ts": "2026-11-23T10:12:00",
+  "session": "A",
+  "turn": 7,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:12 - patient said: Yes, please confirm it.",
+  "importance": 4
+ },
+ {
+  "id": "EPI-9",
+  "user": "U1",
+  "ts": "2026-11-23T10:14:00",
+  "session": "A",
+  "turn": 8,
+  "kind": "observation",
+  "text": "23 Nov 2026 10:14 - patient said: By the way, the portal showed ERR-305 but the money was still deducted. I'm not happy about this.",
+  "importance": 8
+ },
+ {
+  "id": "EPI-10",
+  "user": "U1",
+  "ts": "2026-11-23T10:14:00",
+  "session": "A",
+  "turn": 8,
+  "kind": "reflection",
+  "text": "Reflection: Patient Priya Sharma (LHC-P204871) has a penicillin allergy [EPI-1, EPI-2].",
+  "importance": 8
+ },
+ {
+  "id": "EPI-11",
+  "user": "U1",
+  "ts": "2026-11-23T10:14:00",
+  "session": "A",
+  "turn": 8,
+  "kind": "reflection",
+  "text": "Reflection: She successfully booked a consultation with Dr. Sanjay Kulkarni for a new knee issue on Sat 28 Nov 2026 at 10:00 (BK-260401) [EPI-4, EPI-5, EPI-7].",
+  "importance": 8
+ },
+ {
+  "id": "EPI-12",
+  "user": "U1",
+  "ts": "2026-11-23T10:14:00",
+  "session": "A",
+  "turn": 8,
+  "kind": "reflection",
+  "text": "Reflection: She reported an unresolved billing issue where the portal showed error ERR-305 despite money being deducted [EPI-9].",
+  "importance": 8
+ },
+ {
+  "id": "EPI-13",
+  "user": "U1",
+  "ts": "2026-11-25T10:00:00",
+  "session": "B",
+  "turn": 101,
+  "kind": "observation",
+  "text": "25 Nov 2026 10:00 - patient said: What am I allergic to?",
+  "importance": 5
+ },
+ {
+  "id": "EPI-14",
+  "user": "U1",
+  "ts": "2026-11-25T10:02:00",
+  "session": "B",
+  "turn": 102,
+  "kind": "observation",
+  "text": "25 Nov 2026 10:02 - patient said: What problem did I report last time?",
+  "importance": 3
+ },
+ {
+  "id": "EPI-15",
+  "user": "U1",
+  "ts": "2026-11-26T10:00:00",
+  "session": "C",
+  "turn": 201,
+  "kind": "observation",
+  "text": "26 Nov 2026 10:00 - patient said: Where do I live?",
+  "importance": 5
+ },
+ {
+  "id": "EPI-16",
+  "user": "U1",
+  "ts": "2026-11-26T10:02:00",
+  "session": "C",
+  "turn": 202,
+  "kind": "observation",
+  "text": "26 Nov 2026 10:02 - patient said: What happens if I cancel less than 24 hours before the appointment?",
+  "importance": 3
+ }
+]
